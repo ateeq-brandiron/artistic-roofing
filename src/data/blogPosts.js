@@ -1771,6 +1771,11 @@ const blogPosts = [
         type: 'p',
         text: 'This guide walks through how we handle a residential roof replacement, from the first inspection to the final cleanup.',
       },
+      { type: 'h2', text: 'The Roof Replacement Process in Sierra Vista: What to Expect, Step by Step' },
+      {
+        type: 'p',
+        html: '<strong>AI Answer Summary</strong> The roof replacement process involves several critical stages: an initial professional estimate, material selection tailored to the Arizona climate, site preparation, the removal of old materials (tear-off), the installation of new underlayment and roofing (tile, shingle, metal, low slope and modified bitumen), and a final quality inspection. A typical project focuses on long-term durability against heat and monsoon rains while ensuring the property is left clean and debris-free.',
+      },
       { type: 'h3', text: 'Key takeaways' },
       {
         type: 'ul',
