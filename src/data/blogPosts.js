@@ -1757,7 +1757,7 @@ const blogPosts = [
     author: 'Artistic Roofing Systems',
     excerpt:
       'Learn what the roof replacement process looks like from start to finish. Discover how Artistic Roofing Systems handles estimates, teardowns, and installs in Sierra Vista.',
-    image: '/img/blog/sierra-vista-roof-replacement-cost.png',
+    image: '/img/blog/roof-replacement-process.jpg',
     body: [
       {
         type: 'p',
