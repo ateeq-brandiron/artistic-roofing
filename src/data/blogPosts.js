@@ -1800,11 +1800,11 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'The roofing surface: cracked, displaced, or worn tiles; curling, cracked, or missing shingles; and granule loss.',
-          'Flashing: the metal at walls, chimneys, vents, and roof-to-roof transitions.',
-          'Gutters and drainage: whether water is moving off the roof and away from the house the way it should.',
-          'Visible signs of decking problems: soft spots, sagging, or other signs the wood underneath may be compromised.',
-          'Ventilation: whether the attic is releasing heat and moisture the way it needs to.',
+          { html: '<strong>The roofing surface:</strong> cracked, displaced, or worn tiles; curling, cracked, or missing shingles; and granule loss.' },
+          { html: '<strong>Flashing:</strong> the metal at walls, chimneys, vents, and roof-to-roof transitions.' },
+          { html: '<strong>Gutters and drainage:</strong> whether water is moving off the roof and away from the house the way it should.' },
+          { html: '<strong>Visible signs of decking problems:</strong> soft spots, sagging, or other signs the wood underneath may be compromised.' },
+          { html: '<strong>Ventilation:</strong> whether the attic is releasing heat and moisture the way it needs to.' },
         ],
       },
       {
@@ -1823,9 +1823,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Material options: which roofing systems make sense for your home and why.',
-          'Gutter options: if new gutters are part of the project, we\'ll go over whether 5-inch gutters with 2x3-inch downspouts or 6-inch gutters with 3x4-inch downspouts are the better fit for the amount of water your roof sheds.',
-          'Warranty information: the manufacturer\'s warranty on your materials and our workmanship standards, including what each one does and doesn\'t cover.',
+          { html: '<strong>Material options:</strong> which roofing systems make sense for your home and why.' },
+          { html: '<strong>Gutter options:</strong> if new gutters are part of the project, we\'ll go over whether 5-inch gutters with 2x3-inch downspouts or 6-inch gutters with 3x4-inch downspouts are the better fit for the amount of water your roof sheds.' },
+          { html: '<strong>Warranty information:</strong> the manufacturer\'s warranty on your materials and our workmanship standards, including what each one does and doesn\'t cover.' },
         ],
       },
       {
@@ -1848,7 +1848,7 @@ const blogPosts = [
       },
       {
         type: 'tip',
-        text: 'A note on switching to tile: Going from shingles to tile adds significant weight. Before we recommend that change, the existing trusses and framing need to be evaluated. If they weren\'t designed for the added load, substantial structural modifications may be necessary, and we\'ll explain what that would involve before you decide.',
+        html: '<strong>A note on switching to tile:</strong> Going from shingles to tile adds significant weight. Before we recommend that change, the existing trusses and framing need to be evaluated. If they weren\'t designed for the added load, substantial structural modifications may be necessary, and we\'ll explain what that would involve before you decide.',
       },
       {
         type: 'p',
@@ -1872,8 +1872,8 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'It lets us see the decking. Rot, water damage, or soft spots often aren\'t visible until the old roof is gone.',
-          'New underlayment needs a sound, clean surface. Installing it over damaged wood or old material can undermine the new roof from the start.',
+          { html: '<strong>It lets us see the decking.</strong> Rot, water damage, or soft spots often aren\'t visible until the old roof is gone.' },
+          { html: '<strong>New underlayment needs a sound, clean surface.</strong> Installing it over damaged wood or old material can undermine the new roof from the start.' },
         ],
       },
       {
@@ -1892,12 +1892,12 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Underlayment. This is the water-resistant or moisture barrier installed over the decking. On a tile roof, it\'s the primary waterproofing layer, and the tile protects it from sun and weather. On a shingle roof, it\'s a secondary layer beneath the shingles. If a tile is cracked or displaced, the underlayment underneath can be exposed to the elements until a repair can be done, which is why both layers need to be installed correctly and maintained over time.',
-          'Flashing. Where the roof meets a wall, chimney, skylight, or vent, water has more places to work its way in. Flashing is the metal installed at these transitions to direct water away from the joint and onto the roof surface. We install it following the manufacturer\'s installation specifications.',
-          'Valleys. A valley is the channel formed where two roof slopes meet. Because water from both slopes drains through it, a valley carries more runoff than almost any other part of the roof. We line valleys with a waterproof underlayment and finish them following the manufacturer\'s installation specifications.',
-          'The roofing surface. Shingles go down in straight, overlapping courses, or tiles are set and fastened row by row. This is the stage where you\'ll see the look of your home change.',
-          'Ventilation. Attic ventilation helps release built-up heat and moisture. Balanced ventilation can help reduce heat stress on roofing materials and the structure underneath.',
-          'Gutters (if included). New gutters are sloped toward the downspouts so water drains off the roof and away from your home. 5-inch gutters are installed with 2x3-inch downspouts, and 6-inch gutters are installed with 3x4-inch downspouts.',
+          { html: '<strong>Underlayment.</strong> This is the water-resistant or moisture barrier installed over the decking. On a tile roof, it\'s the primary waterproofing layer, and the tile protects it from sun and weather. On a shingle roof, it\'s a secondary layer beneath the shingles. If a tile is cracked or displaced, the underlayment underneath can be exposed to the elements until a repair can be done, which is why both layers need to be installed correctly and maintained over time.' },
+          { html: '<strong>Flashing.</strong> Where the roof meets a wall, chimney, skylight, or vent, water has more places to work its way in. Flashing is the metal installed at these transitions to direct water away from the joint and onto the roof surface. We install it following the manufacturer\'s installation specifications.' },
+          { html: '<strong>Valleys.</strong> A valley is the channel formed where two roof slopes meet. Because water from both slopes drains through it, a valley carries more runoff than almost any other part of the roof. We line valleys with a waterproof underlayment and finish them following the manufacturer\'s installation specifications.' },
+          { html: '<strong>The roofing surface.</strong> Shingles go down in straight, overlapping courses, or tiles are set and fastened row by row. This is the stage where you\'ll see the look of your home change.' },
+          { html: '<strong>Ventilation.</strong> Attic ventilation helps release built-up heat and moisture. Balanced ventilation can help reduce heat stress on roofing materials and the structure underneath.' },
+          { html: '<strong>Gutters (if included).</strong> New gutters are sloped toward the downspouts so water drains off the roof and away from your home. 5-inch gutters are installed with 2x3-inch downspouts, and 6-inch gutters are installed with 3x4-inch downspouts.' },
         ],
       },
       { type: 'h2', text: 'Phase 5: Cleanup and Final Walkthrough' },
@@ -1908,10 +1908,10 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Magnetic sweep: We run magnetic sweepers over the yard, driveway, and work areas to pick up loose nails. We\'re thorough, but it\'s still worth keeping an eye out, especially in areas where kids, pets, or tires travel.',
-          'Debris removal: Old roofing material is hauled away and disposed of.',
-          'Quality check: An experienced supervisor walks the roof and checks the flashing, edges, seals, and finish against our installation standards and the manufacturer\'s specifications.',
-          'Walkthrough with you: We\'ll go over the finished work, answer your questions, and make sure you know who to call if anything comes up after the job is done.',
+          { html: '<strong>Magnetic sweep:</strong> We run magnetic sweepers over the yard, driveway, and work areas to pick up loose nails. We\'re thorough, but it\'s still worth keeping an eye out, especially in areas where kids, pets, or tires travel.' },
+          { html: '<strong>Debris removal:</strong> Old roofing material is hauled away and disposed of.' },
+          { html: '<strong>Quality check:</strong> An experienced supervisor walks the roof and checks the flashing, edges, seals, and finish against our installation standards and the manufacturer\'s specifications.' },
+          { html: '<strong>Walkthrough with you:</strong> We\'ll go over the finished work, answer your questions, and make sure you know who to call if anything comes up after the job is done.' },
         ],
       },
       { type: 'h2', text: 'Working With a Local Roofing Company' },

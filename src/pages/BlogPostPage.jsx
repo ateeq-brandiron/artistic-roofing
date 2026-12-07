@@ -89,7 +89,7 @@ function BodyBlock({ block }) {
             fontFamily: 'Outfit, sans-serif', fontWeight: 500,
             fontSize: 'clamp(15px, 1.5vw, 17px)', lineHeight: '160%',
             color: '#000', margin: 0,
-          }}>{block.text}</p>
+          }} {...(block.html ? { dangerouslySetInnerHTML: { __html: block.html } } : {})}>{block.html ? undefined : block.text}</p>
         </div>
       );
     case 'img':
