@@ -1738,6 +1738,193 @@ const blogPosts = [
       },
     ],
   },
+  {
+    id: 'roof-replacement-process',
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'How long does a roof replacement take?', acceptedAnswer: { '@type': 'Answer', text: 'Many residential roof replacements take roughly 2 to 5 days. The exact timeline depends on the size and complexity of the roof, the material, how much decking repair is needed, and the weather. Tile roofs generally take longer than shingle roofs because the layout takes more time to set.' } },
+        { '@type': 'Question', name: 'Do I need to leave my house during the replacement?', acceptedAnswer: { '@type': 'Answer', text: 'No, but it will be noisy, especially during tear-off and installation. If you work from home or have pets that are sensitive to loud sounds, you may want to plan some time away during those stages.' } },
+        { '@type': 'Question', name: 'Should I replace my gutters at the same time as my roof?', acceptedAnswer: { '@type': 'Answer', text: "It's often worth considering. Replacing gutters during a roof replacement lets us make sure the drip edge, flashing, and new gutters work together as one drainage system, instead of fitting new roof edges to older gutters. We install 5-inch gutters with 2x3-inch downspouts and 6-inch gutters with 3x4-inch downspouts, and we'll recommend a size based on your roof's water runoff." } },
+        { '@type': 'Question', name: 'What happens if it rains during the installation?', acceptedAnswer: { '@type': 'Answer', text: "We watch the forecast closely and only open up as much of the roof as we can dry in (cover with underlayment) by the end of the day. If unexpected weather moves in, we have tarps and procedures in place to help protect your home until work can continue." } },
+        { '@type': 'Question', name: 'How do I know if I need a full replacement or just a repair?', acceptedAnswer: { '@type': 'Answer', text: "During the inspection, we look at the age of the roofing materials and how widespread the damage is. If the roof is in good overall condition and the damage is limited to one area, a repair may be enough. If the materials are near the end of their service life or the underlayment is deteriorating across large sections, we'll usually recommend a replacement, because repeated repairs on a roof in that condition tend to address symptoms rather than the underlying problem." } },
+      ],
+    },
+    title: 'What Is the Roof Replacement Process? A Complete Guide',
+    category: 'Roofing Tips',
+    date: '2026-12-07',
+    author: 'Artistic Roofing Systems',
+    excerpt:
+      'Learn what the roof replacement process looks like from start to finish. Discover how Artistic Roofing Systems handles estimates, teardowns, and installs in Sierra Vista.',
+    image: '/img/blog/sierra-vista-roof-replacement-cost.png',
+    body: [
+      {
+        type: 'p',
+        text: 'Replacing a roof is a big decision, and most of the work happens where you can\'t see it. You hear the crew overhead and see the trucks in the driveway, but it\'s fair to wonder what\'s actually going on up there.',
+      },
+      {
+        type: 'p',
+        text: 'At Artistic Roofing Systems, LLC, we\'d rather you know what\'s happening on your roof than have to guess. Whether your roof is showing its age, has cracked or displaced tiles, or has taken years of sun, wind, and weather, knowing the steps ahead makes the project easier to plan around.',
+      },
+      {
+        type: 'p',
+        text: 'This guide walks through how we handle a residential roof replacement, from the first inspection to the final cleanup.',
+      },
+      { type: 'h3', text: 'Key takeaways' },
+      {
+        type: 'ul',
+        items: [
+          'Every replacement starts with an inspection. We don\'t quote a roof we haven\'t seen.',
+          'Your estimate covers material options, gutter options, and which warranties apply to your project.',
+          'A full replacement includes tearing off the old roof down to the decking so we can check the wood underneath.',
+          'Underlayment and flashing do much of the waterproofing for a tile or metal roof. The tile or metal protects the underlayment from UV exposure and weathering.',
+          'Cleanup is part of the job, and we go over the finished work with you before we call it done.',
+        ],
+      },
+      { type: 'h2', text: 'Phase 1: The Inspection and Estimate' },
+      {
+        type: 'p',
+        text: 'No two roofs are in the same condition, so we don\'t price a replacement until we\'ve been on yours.',
+      },
+      { type: 'h3', text: 'The Inspection' },
+      {
+        type: 'p',
+        text: 'We look at more than the shingles or tiles. A typical inspection covers:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'The roofing surface: cracked, displaced, or worn tiles; curling, cracked, or missing shingles; and granule loss.',
+          'Flashing: the metal at walls, chimneys, vents, and roof-to-roof transitions.',
+          'Gutters and drainage: whether water is moving off the roof and away from the house the way it should.',
+          'Visible signs of decking problems: soft spots, sagging, or other signs the wood underneath may be compromised.',
+          'Ventilation: whether the attic is releasing heat and moisture the way it needs to.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'If you\'ve noticed stains on a ceiling or wall, we\'ll help track down where the moisture is coming from. A stain may point to a roof problem, but it can also come from plumbing, HVAC condensation lines, or pool or solar water heater lines running through the attic, so the source should be confirmed before anyone assumes it\'s the roof.',
+      },
+      {
+        type: 'p',
+        text: 'Some conditions, especially decking damage, can\'t be fully confirmed until the old roof comes off. If that\'s a possibility on your home, we\'ll tell you up front.',
+      },
+      { type: 'h3', text: 'The Written Estimate' },
+      {
+        type: 'p',
+        text: 'After the inspection, you\'ll get a detailed written estimate, not a number on a notepad. It covers:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Material options: which roofing systems make sense for your home and why.',
+          'Gutter options: if new gutters are part of the project, we\'ll go over whether 5-inch gutters with 2x3-inch downspouts or 6-inch gutters with 3x4-inch downspouts are the better fit for the amount of water your roof sheds.',
+          'Warranty information: the manufacturer\'s warranty on your materials and our workmanship standards, including what each one does and doesn\'t cover.',
+        ],
+      },
+      { type: 'h2', text: 'Phase 2: Choosing Your Roofing System' },
+      {
+        type: 'p',
+        text: 'Roofs in Sierra Vista deal with intense sun and UV exposure, long stretches of heat, wide day-to-night temperature swings, high winds, and seasonal heavy rain. The material matters, but so does how well the whole system fits your home\'s structure, roof slope, style, and budget.',
+      },
+      {
+        type: 'tip',
+        text: 'A note on switching to tile: Going from shingles to tile adds significant weight. Before we recommend that change, the existing trusses and framing need to be evaluated. If they weren\'t designed for the added load, substantial structural modifications may be necessary, and we\'ll explain what that would involve before you decide.',
+      },
+      {
+        type: 'p',
+        text: 'Once the system is chosen, we help you match color, profile, and finish to your home\'s architecture. That\'s where the "Artistic" in our name comes in.',
+      },
+      { type: 'h2', text: 'Phase 3: Preparation and Tear-Off' },
+      {
+        type: 'p',
+        text: 'Once materials are delivered and the crew arrives, the work starts.',
+      },
+      { type: 'h3', text: 'Protecting Your Property' },
+      {
+        type: 'p',
+        text: 'Before anything comes off the roof, we use tarps and boards to protect your landscaping, AC units, and driveway. Our goal is to leave your property the way we found it, plus a new roof.',
+      },
+      { type: 'h3', text: 'The Tear-Off' },
+      {
+        type: 'p',
+        text: 'On a full replacement, we remove the existing roofing down to the wood decking. There are two reasons for this:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'It lets us see the decking. Rot, water damage, or soft spots often aren\'t visible until the old roof is gone.',
+          'New underlayment needs a sound, clean surface. Installing it over damaged wood or old material can undermine the new roof from the start.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'If we find damaged or deteriorated decking, we\'ll show you what we found and explain the repair before the new roof goes on. If the problem extends past the decking into the framing, it may need further evaluation before work continues.',
+      },
+      { type: 'h2', text: 'Phase 4: Installation' },
+      {
+        type: 'p',
+        text: 'With the decking sound, installation begins. Each layer has a specific job:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Underlayment. This is the water-resistant barrier installed over the decking. On a tile roof, it\'s the primary waterproofing layer, and the tile protects it from sun and weather. On a shingle roof, it\'s a secondary layer beneath the shingles.',
+          'Flashing. Where the roof meets a wall, chimney, skylight, or vent, water has more places to work its way in. Flashing is the metal installed at these transitions to direct water away from the joint and onto the roof surface.',
+          'Valleys. A valley is the channel formed where two roof slopes meet. Because water from both slopes drains through it, a valley carries more runoff than almost any other part of the roof. We line valleys with a waterproof underlayment and finish them following the manufacturer\'s installation specifications.',
+          'The roofing surface. Shingles go down in straight, overlapping courses, or tiles are set and fastened row by row.',
+          'Ventilation. Attic ventilation helps release built-up heat and moisture and can help reduce heat stress on roofing materials.',
+          'Gutters (if included). New gutters are sloped toward the downspouts so water drains off the roof and away from your home.',
+        ],
+      },
+      { type: 'h2', text: 'Phase 5: Cleanup and Final Walkthrough' },
+      {
+        type: 'p',
+        text: 'The job isn\'t finished when the last tile or shingle is in place.',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Magnetic sweep: We run magnetic sweepers over the yard, driveway, and work areas to pick up loose nails.',
+          'Debris removal: Old roofing material is hauled away and disposed of.',
+          'Quality check: An experienced supervisor walks the roof and checks the flashing, edges, seals, and finish against our installation standards and the manufacturer\'s specifications.',
+          'Walkthrough with you: We\'ll go over the finished work, answer your questions, and make sure you know who to call if anything comes up after the job is done.',
+        ],
+      },
+      { type: 'h2', text: 'Working With a Local Roofing Company' },
+      {
+        type: 'p',
+        html: "Artistic Roofing Systems, LLC serves Sierra Vista and surrounding areas, which means we're close by when you have a question, need a follow-up visit, or want to talk through warranty coverage down the road. Throughout the project, we keep you updated on what's happening on your roof so you're never left wondering. <a href='/contact'>Contact us</a> to schedule a roof inspection.",
+      },
+      { type: 'h2', text: 'Frequently Asked Questions: Common Questions About the Roof Replacement Process' },
+      { type: 'h3', text: 'How long does a roof replacement take?' },
+      {
+        type: 'p',
+        text: 'Many residential roof replacements take roughly 2 to 5 days. The exact timeline depends on the size and complexity of the roof, the material, how much decking repair is needed, and the weather. Tile roofs generally take longer than shingle roofs because the layout takes more time to set.',
+      },
+      { type: 'h3', text: 'Do I need to leave my house during the replacement?' },
+      {
+        type: 'p',
+        text: 'No, but it will be noisy, especially during tear-off and installation. If you work from home or have pets that are sensitive to loud sounds, you may want to plan some time away during those stages.',
+      },
+      { type: 'h3', text: 'Should I replace my gutters at the same time as my roof?' },
+      {
+        type: 'p',
+        text: "It's often worth considering. Replacing gutters during a roof replacement lets us make sure the drip edge, flashing, and new gutters work together as one drainage system. We install 5-inch gutters with 2x3-inch downspouts and 6-inch gutters with 3x4-inch downspouts, and we'll recommend a size based on your roof's water runoff.",
+      },
+      { type: 'h3', text: 'What happens if it rains during the installation?' },
+      {
+        type: 'p',
+        text: "We watch the forecast closely and only open up as much of the roof as we can dry in (cover with underlayment) by the end of the day. If unexpected weather moves in, we have tarps and procedures in place to help protect your home until work can continue.",
+      },
+      { type: 'h3', text: 'How do I know if I need a full replacement or just a repair?' },
+      {
+        type: 'p',
+        html: "During the inspection, we look at the age of the roofing materials and how widespread the damage is. If the roof is in good overall condition and the damage is limited to one area, a repair may be enough. If the materials are near the end of their service life or the underlayment is deteriorating across large sections, we'll usually recommend a replacement. <a href='/contact'>Contact Artistic Roofing Systems LLC</a> to schedule a roof inspection.",
+      },
+    ],
+  },
 ];
 
 export default blogPosts;
