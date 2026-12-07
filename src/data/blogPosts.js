@@ -61,10 +61,10 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Intense UV Radiation: The constant sun exposure accelerates the breakdown of many roofing materials, leading to fading, cracking, and brittleness over time.',
-          'Extreme Temperature Swings: Hot days followed by cool nights cause materials to expand and contract, which can stress seams and fasteners.',
-          'Monsoon Season: Heavy downpours, strong winds, and sometimes hail — your roof needs to be ready to shed water efficiently and withstand gusts.',
-          'Dust and Debris: Dust storms carry abrasive particles that slowly wear down surfaces, and accumulating dust can trap heat.',
+          { html: '<strong>Intense UV Radiation:</strong> The constant sun exposure accelerates the breakdown of many roofing materials, leading to fading, cracking, and brittleness over time.' },
+          { html: '<strong>Extreme Temperature Swings:</strong> Hot days followed by cool nights cause materials to expand and contract, which can stress seams and fasteners.' },
+          { html: '<strong>Monsoon Season:</strong> Heavy downpours, strong winds, and sometimes hail — your roof needs to be ready to shed water efficiently and withstand gusts.' },
+          { html: '<strong>Dust and Debris:</strong> Dust storms carry abrasive particles that slowly wear down surfaces, and accumulating dust can trap heat.' },
         ],
       },
       { type: 'h2', text: 'Popular Roofing Materials for Sierra Vista Homes and Businesses' },
@@ -76,9 +76,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Pros: Affordable, versatile, good impact resistance against small hail, decent lifespan (20–30 years)',
-          'Cons: Can be susceptible to granular loss from intense sun, may curl or crack over time in extreme heat',
-          'Best for: Budget-conscious homeowners looking for a reliable, attractive option',
+          { html: '<strong>Pros:</strong> Affordable, versatile, good impact resistance against small hail, decent lifespan (20–30 years)' },
+          { html: '<strong>Cons:</strong> Can be susceptible to granular loss from intense sun, may curl or crack over time in extreme heat' },
+          { html: '<strong>Best for:</strong> Budget-conscious homeowners looking for a reliable, attractive option' },
         ],
       },
       {
@@ -93,38 +93,38 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Pros: Exceptional longevity (50+ years), excellent heat reflection, superb fire resistance, very low maintenance',
-          'Cons: Higher upfront cost, heavy (requires strong roof structure), can be fragile to walk on',
-          'Best for: Homeowners seeking a long-lasting, aesthetically distinctive roof with superior performance',
+          { html: '<strong>Pros:</strong> Exceptional longevity (50+ years), excellent heat reflection, superb fire resistance, very low maintenance' },
+          { html: '<strong>Cons:</strong> Higher upfront cost, heavy (requires strong roof structure), can be fragile to walk on' },
+          { html: '<strong>Best for:</strong> Homeowners seeking a long-lasting, aesthetically distinctive roof with superior performance' },
         ],
       },
       { type: 'h3', text: '3. Metal Roofing' },
       {
         type: 'ul',
         items: [
-          'Pros: Outstanding durability (50–70 years), excellent energy efficiency, resistant to fire, wind, and hail',
-          'Cons: Higher upfront cost than shingles, requires specialized installers',
-          'Best for: Property owners looking for a premium, long-term investment with significant energy savings',
+          { html: '<strong>Pros:</strong> Outstanding durability (50–70 years), excellent energy efficiency, resistant to fire, wind, and hail' },
+          { html: '<strong>Cons:</strong> Higher upfront cost than shingles, requires specialized installers' },
+          { html: '<strong>Best for:</strong> Property owners looking for a premium, long-term investment with significant energy savings' },
         ],
       },
       { type: 'h3', text: '4. Flat and Low-Slope Roofing (TPO, Modified Bitumen)' },
       {
         type: 'ul',
         items: [
-          'Pros: Durable, watertight, good for managing rooftop HVAC units, excellent UV resistance for TPO',
-          'Cons: Requires specific drainage solutions, can be susceptible to ponding water if not installed correctly',
-          'Best for: Commercial properties, garages, patios, or architectural designs with minimal roof pitch',
+          { html: '<strong>Pros:</strong> Durable, watertight, good for managing rooftop HVAC units, excellent UV resistance for TPO' },
+          { html: '<strong>Cons:</strong> Requires specific drainage solutions, can be susceptible to ponding water if not installed correctly' },
+          { html: '<strong>Best for:</strong> Commercial properties, garages, patios, or architectural designs with minimal roof pitch' },
         ],
       },
       { type: 'h2', text: 'What to Look for in a Sierra Vista Roofing Contractor' },
       {
         type: 'ul',
         items: [
-          'Local Presence and Reputation: A local roofer knows Sierra Vista building codes and is easier to reach if issues arise',
-          'Licensing and Insurance: Verify their Arizona ROC license number; confirm they carry both workers\' compensation and general liability insurance',
-          'Clear Contract and Warranty: Get everything in writing — scope, materials, dates, payment schedule, and both manufacturer and workmanship warranties',
-          'Experience and Certifications: Manufacturer certifications (GAF, Owens Corning, CertainTeed, TRI) mean trained installers and potentially extended warranties',
-          'Communication: Good communication throughout the process is vital for a smooth project',
+          { html: '<strong>Local Presence and Reputation:</strong> A local roofer knows Sierra Vista building codes and is easier to reach if issues arise' },
+          { html: '<strong>Licensing and Insurance:</strong> Verify their Arizona ROC license number; confirm they carry both workers\' compensation and general liability insurance' },
+          { html: '<strong>Clear Contract and Warranty:</strong> Get everything in writing — scope, materials, dates, payment schedule, and both manufacturer and workmanship warranties' },
+          { html: '<strong>Experience and Certifications:</strong> Manufacturer certifications (GAF, Owens Corning, CertainTeed, TRI) mean trained installers and potentially extended warranties' },
+          { html: '<strong>Communication:</strong> Good communication throughout the process is vital for a smooth project' },
         ],
       },
       { type: 'h2', text: 'The Roofing Process: What to Expect' },
@@ -135,16 +135,16 @@ const blogPosts = [
       {
         type: 'ol',
         items: [
-          'Initial Consultation & Inspection: Assessment of your existing roof and discussion of needs',
-          'Estimate & Contract: Detailed proposal — review carefully before signing',
-          'Scheduling: Good roofers are often booked a few weeks out during peak seasons',
-          'Material Delivery: Usually a day or two before work begins',
-          'Tear-Off: Old roofing material removed down to the decking',
-          'Decking Inspection & Repair: Underlying deck inspected; damaged sections replaced',
-          'Underlayment Installation: Protective moisture barrier installed over decking',
-          'Flashing & Ventilation: Critical for preventing leaks and extending roof life',
-          'Material Installation: New roofing installed to manufacturer specifications',
-          'Cleanup & Final Inspection: Magnetic nail sweeps; walk-through with you to confirm satisfaction',
+          { html: '<strong>Initial Consultation &amp; Inspection:</strong> Assessment of your existing roof and discussion of needs' },
+          { html: '<strong>Estimate &amp; Contract:</strong> Detailed proposal — review carefully before signing' },
+          { html: '<strong>Scheduling:</strong> Good roofers are often booked a few weeks out during peak seasons' },
+          { html: '<strong>Material Delivery:</strong> Usually a day or two before work begins' },
+          { html: '<strong>Tear-Off:</strong> Old roofing material removed down to the decking' },
+          { html: '<strong>Decking Inspection &amp; Repair:</strong> Underlying deck inspected; damaged sections replaced' },
+          { html: '<strong>Underlayment Installation:</strong> Protective moisture barrier installed over decking' },
+          { html: '<strong>Flashing &amp; Ventilation:</strong> Critical for preventing leaks and extending roof life' },
+          { html: '<strong>Material Installation:</strong> New roofing installed to manufacturer specifications' },
+          { html: '<strong>Cleanup &amp; Final Inspection:</strong> Magnetic nail sweeps; walk-through with you to confirm satisfaction' },
         ],
       },
       { type: 'h2', text: 'Maintaining Your Sierra Vista Roof' },
@@ -233,9 +233,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Explain everything: from inspection findings to proposed solutions, materials, timeline, and costs',
-          'Provide detailed proposals: scope of work, materials, warranty information, payment schedule, projected dates',
-          'Offer a written contract: never agree to work without a signed contract covering all agreed-upon terms',
+          { html: '<strong>Explain everything:</strong> from inspection findings to proposed solutions, materials, timeline, and costs' },
+          { html: '<strong>Provide detailed proposals:</strong> scope of work, materials, warranty information, payment schedule, projected dates' },
+          { html: '<strong>Offer a written contract:</strong> never agree to work without a signed contract covering all agreed-upon terms' },
         ],
       },
       { type: 'h3', text: '4. Quality Materials Suited for the Region' },
@@ -362,12 +362,12 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Financial Liability: Covered by contractor\'s insurance vs. often falls on the homeowner',
-          'Work Quality: Backed by manufacturer certifications (TRI, Polyglass) vs. no guarantee of training or code compliance',
-          'Property Damage: Covered by General Liability vs. typically paid out of pocket',
-          'Permits & Codes: Handled as part of the job vs. often skipped, which can surface during a home inspection',
-          'Manufacturer Warranties: Stays valid when installation follows specs vs. often voided due to improper installation',
-          'Recourse if Work Fails: Bond or Recovery Fund claim available vs. little to no formal recourse',
+          { html: '<strong>Financial Liability:</strong> Covered by contractor\'s insurance vs. often falls on the homeowner' },
+          { html: '<strong>Work Quality:</strong> Backed by manufacturer certifications (TRI, Polyglass) vs. no guarantee of training or code compliance' },
+          { html: '<strong>Property Damage:</strong> Covered by General Liability vs. typically paid out of pocket' },
+          { html: '<strong>Permits &amp; Codes:</strong> Handled as part of the job vs. often skipped, which can surface during a home inspection' },
+          { html: '<strong>Manufacturer Warranties:</strong> Stays valid when installation follows specs vs. often voided due to improper installation' },
+          { html: '<strong>Recourse if Work Fails:</strong> Bond or Recovery Fund claim available vs. little to no formal recourse' },
         ],
       },
       { type: 'h2', text: "Why 'Local' and 'Certified' Matter in Southeast Arizona" },
@@ -484,9 +484,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          "Licensed: Proves they've met the state's requirements for competency and character",
-          "Bonded: Provides consumer protection if the contractor fails to complete the job or meet legal obligations",
-          "Insured: Includes general liability and workers' compensation to protect both your property and the people working on it — the baseline for any reputable roofing company per the National Roofing Contractors Industry Alliance",
+          { html: "<strong>Licensed:</strong> Proves they've met the state's requirements for competency and character" },
+          { html: "<strong>Bonded:</strong> Provides consumer protection if the contractor fails to complete the job or meet legal obligations" },
+          { html: "<strong>Insured:</strong> Includes general liability and workers' compensation to protect both your property and the people working on it — the baseline for any reputable roofing company per the National Roofing Contractors Industry Alliance" },
         ],
       },
       {
@@ -506,8 +506,8 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'TRI Certified: Specialized training on tile installation from manufacturers like Westlake and Eagle Roofing Products — critical for Southeast Arizona homes',
-          'Polyglass Trained: Specialists in roof coatings and restoration for flat and low-slope roofs, using advanced multi-layer systems',
+          { html: '<strong>TRI Certified:</strong> Specialized training on tile installation from manufacturers like Westlake and Eagle Roofing Products — critical for Southeast Arizona homes' },
+          { html: '<strong>Polyglass Trained:</strong> Specialists in roof coatings and restoration for flat and low-slope roofs, using advanced multi-layer systems' },
         ],
       },
       {
@@ -517,10 +517,10 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Warranty Support — Certified: Often qualifies for extended manufacturer warranties | Handyman: Workmanship warranty only (if any)',
-          'Technical Training — Certified: Specialized knowledge of water shedding and flashings | Handyman: General best-guess installation',
-          'Material Access — Certified: Access to top-tier brands like GAF, Owens Corning, and Tamko | Handyman: Limited to off-the-shelf retail products',
-          'Code Compliance — Certified: Up to date on Arizona-specific thermal requirements | Handyman: May miss local climate-adapted standards',
+          { html: '<strong>Warranty Support —</strong> Certified: Often qualifies for extended manufacturer warranties | Handyman: Workmanship warranty only (if any)' },
+          { html: '<strong>Technical Training —</strong> Certified: Specialized knowledge of water shedding and flashings | Handyman: General best-guess installation' },
+          { html: '<strong>Material Access —</strong> Certified: Access to top-tier brands like GAF, Owens Corning, and Tamko | Handyman: Limited to off-the-shelf retail products' },
+          { html: '<strong>Code Compliance —</strong> Certified: Up to date on Arizona-specific thermal requirements | Handyman: May miss local climate-adapted standards' },
         ],
       },
       { type: 'h2', text: '4. Prioritize Climate-Adapted Solutions' },
@@ -531,9 +531,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Reflective Coatings: Using Polyglass systems to help bounce heat away from a commercial building',
-          'High-Wind Shingles: GAF or Owens Corning products rated for the sudden gusts we get in the desert',
-          'On-Site Gutter Fabrication: Custom seamless gutters, measured and cut at your home, built to handle our heavy rainfall events',
+          { html: '<strong>Reflective Coatings:</strong> Using Polyglass systems to help bounce heat away from a commercial building' },
+          { html: '<strong>High-Wind Shingles:</strong> GAF or Owens Corning products rated for the sudden gusts we get in the desert' },
+          { html: '<strong>On-Site Gutter Fabrication:</strong> Custom seamless gutters, measured and cut at your home, built to handle our heavy rainfall events' },
         ],
       },
       { type: 'h2', text: '5. Transparency in Pricing and Communication' },
@@ -691,11 +691,11 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'The roofing surface: condition of shingles, tile, membrane, or coating',
-          'Flashing: material around chimneys, vents, skylights, and walls — one of the most common leak points',
-          'Underlayment: especially on tile roofs, where it does most of the waterproofing',
-          'Gutters and drainage: clogged gutters can contribute to fascia and soffit damage',
-          'The attic: signs of moisture, staining, and ventilation quality',
+          { html: '<strong>The roofing surface:</strong> condition of shingles, tile, membrane, or coating' },
+          { html: '<strong>Flashing:</strong> material around chimneys, vents, skylights, and walls — one of the most common leak points' },
+          { html: '<strong>Underlayment:</strong> especially on tile roofs, where it does most of the waterproofing' },
+          { html: '<strong>Gutters and drainage:</strong> clogged gutters can contribute to fascia and soffit damage' },
+          { html: '<strong>The attic:</strong> signs of moisture, staining, and ventilation quality' },
         ],
       },
       { type: 'h2', text: 'Frequently Asked Questions' },
@@ -1009,10 +1009,10 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Shingle roofs: Large sections of missing or torn shingles expose the underlayment to sun and weather',
-          'Tile roofs: Cracked, slipped, or missing tiles can expose the underlayment — the primary waterproofing layer — to UV and weather',
-          'Low-slope roofs: Punctures, tears, or lifted seams in the membrane can allow water through',
-          'Flashing: Lifted, bent, or missing flashing at chimneys, skylights, and wall transitions leaves joints unprotected',
+          { html: '<strong>Shingle roofs:</strong> Large sections of missing or torn shingles expose the underlayment to sun and weather' },
+          { html: '<strong>Tile roofs:</strong> Cracked, slipped, or missing tiles can expose the underlayment — the primary waterproofing layer — to UV and weather' },
+          { html: '<strong>Low-slope roofs:</strong> Punctures, tears, or lifted seams in the membrane can allow water through' },
+          { html: '<strong>Flashing:</strong> Lifted, bent, or missing flashing at chimneys, skylights, and wall transitions leaves joints unprotected' },
         ],
       },
       { type: 'h3', text: '3. Signs of Structural Damage' },
@@ -1244,18 +1244,18 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'What it generally covers: manufacturing defects that cause the material to fail before it should',
-          'What it generally doesn\'t cover: installation errors, storm or impact damage, and normal weathering',
-          'How long it lasts: varies widely by product; "lifetime" warranties are often narrower than they sound',
+          { html: '<strong>What it generally covers:</strong> manufacturing defects that cause the material to fail before it should' },
+          { html: '<strong>What it generally doesn\'t cover:</strong> installation errors, storm or impact damage, and normal weathering' },
+          { html: '<strong>How long it lasts:</strong> varies widely by product; "lifetime" warranties are often narrower than they sound' },
         ],
       },
       { type: 'h3', text: '2. The Workmanship Warranty (the Installation)' },
       {
         type: 'ul',
         items: [
-          'What it generally covers: problems traced back to installation — flashing not sealed correctly, tile or shingles not set properly',
-          'What it generally doesn\'t cover: normal wear, storm damage, or impact damage from falling branches or debris',
-          'How long it lasts: no industry standard; each contractor sets their own terms — ask to see it in writing before you sign',
+          { html: '<strong>What it generally covers:</strong> problems traced back to installation — flashing not sealed correctly, tile or shingles not set properly' },
+          { html: '<strong>What it generally doesn\'t cover:</strong> normal wear, storm damage, or impact damage from falling branches or debris' },
+          { html: '<strong>How long it lasts:</strong> no industry standard; each contractor sets their own terms — ask to see it in writing before you sign' },
         ],
       },
       {
@@ -1390,9 +1390,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Sun exposure. Over time, UV exposure can dry out sealants and wear down some roofing materials.',
-          'Temperature swings. Daily expansion and contraction can put stress on flashing and the transitions where roof sections meet.',
-          'Heavy & seasonal rain. Heavy, fast storms test drainage and the details at valleys, edges, and roof penetrations.',
+          { html: '<strong>Sun exposure.</strong> Over time, UV exposure can dry out sealants and wear down some roofing materials.' },
+          { html: '<strong>Temperature swings.</strong> Daily expansion and contraction can put stress on flashing and the transitions where roof sections meet.' },
+          { html: '<strong>Heavy &amp; seasonal rain.</strong> Heavy, fast storms test drainage and the details at valleys, edges, and roof penetrations.' },
         ],
       },
       {
@@ -1407,9 +1407,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Tile roofing. The tile is the visible layer, but the underlayment beneath it does the primary waterproofing work. That\'s why our assessments look at both, not just whether the tile looks intact.',
-          'Asphalt shingle roofing. A common choice for pitched residential roofs, with a range of product lines and finishes.',
-          'Low-slope roofing. Modified bitumen systems, including smooth torch and granular torch, plus roof coatings where they suit the existing system. These are used on commercial buildings and on residential low-slope areas, including porches, carports, and additions.',
+          { html: '<strong>Tile roofing.</strong> The tile is the visible layer, but the underlayment beneath it does the primary waterproofing work. That\'s why our assessments look at both, not just whether the tile looks intact.' },
+          { html: '<strong>Asphalt shingle roofing.</strong> A common choice for pitched residential roofs, with a range of product lines and finishes.' },
+          { html: '<strong>Low-slope roofing.</strong> Modified bitumen systems, including smooth torch and granular torch, plus roof coatings where they suit the existing system. These are used on commercial buildings and on residential low-slope areas, including porches, carports, and additions.' },
         ],
       },
       {
@@ -1424,9 +1424,9 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          "Realistic scheduling. We tell you when to expect us. If weather or material delivery changes the plan, we call you rather than leaving you to wonder.",
-          "Honest assessments. If a repair is the sound option, we'll say so and explain why. If a repair wouldn't hold, we'll tell you that too, then walk you through what a replacement involves.",
-          "Itemized estimates. You see what's included before work begins. If we uncover something during the job, like damaged decking under old shingles, we stop, show you the problem, and go over options and cost before moving forward.",
+          { html: "<strong>Realistic scheduling.</strong> We tell you when to expect us. If weather or material delivery changes the plan, we call you rather than leaving you to wonder." },
+          { html: "<strong>Honest assessments.</strong> If a repair is the sound option, we'll say so and explain why. If a repair wouldn't hold, we'll tell you that too, then walk you through what a replacement involves." },
+          { html: "<strong>Itemized estimates.</strong> You see what's included before work begins. If we uncover something during the job, like damaged decking under old shingles, we stop, show you the problem, and go over options and cost before moving forward." },
         ],
       },
       {
@@ -1459,10 +1459,10 @@ const blogPosts = [
       {
         type: 'ol',
         items: [
-          'Inspection and estimate. We look at the roof, explain what we found, and walk through our recommendation and the reasoning behind it.',
-          'Before work begins. You know the scope, the schedule, and what\'s included in the estimate.',
-          'During the project. We keep you updated as the work moves from tear-off to installation. If something unexpected comes up, you hear about it before we proceed.',
-          'Final walkthrough. We go over the finished work with you and answer your questions.',
+          { html: '<strong>Inspection and estimate.</strong> We look at the roof, explain what we found, and walk through our recommendation and the reasoning behind it.' },
+          { html: '<strong>Before work begins.</strong> You know the scope, the schedule, and what\'s included in the estimate.' },
+          { html: '<strong>During the project.</strong> We keep you updated as the work moves from tear-off to installation. If something unexpected comes up, you hear about it before we proceed.' },
+          { html: '<strong>Final walkthrough.</strong> We go over the finished work with you and answer your questions.' },
         ],
       },
       { type: 'h2', text: 'Warranty Coverage and Long-Term Support' },
@@ -1585,7 +1585,7 @@ const blogPosts = [
         type: 'ul',
         items: [
           { html: '5-inch gutters: A standard residential <a href="https://www.englertinc.com/articles/k-style-gutters-comparison-how-install-and-pros-and-cons">gutter size</a> that provides effective water management while maintaining a lower-profile appearance. Artistic Roofing Systems LLC installs 5-inch gutters with 2x3-inch downspouts.' },
-          '6-inch gutters: Wider and deeper than 5-inch systems, providing greater water-handling capacity for roofs that require increased drainage. Artistic Roofing Systems LLC installs 6-inch gutters with 3x4-inch downspouts.',
+          { html: '<strong>6-inch gutters:</strong> Wider and deeper than 5-inch systems, providing greater water-handling capacity for roofs that require increased drainage. Artistic Roofing Systems LLC installs 6-inch gutters with 3x4-inch downspouts.' },
         ],
       },
       { type: 'h3', text: 'How much more water does a 6-inch gutter handle?' },
@@ -1617,10 +1617,10 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Water against your walls: Runoff splashing onto stucco, siding, and trim.',
-          'Moisture near the foundation: Water collecting at the base of the house rather than being carried away from it.',
-          'Soil and landscape erosion: Washed-out gravel beds, exposed roots, and channels cut along the drip line.',
-          'Fascia deterioration: Repeated wetting of the fascia boards behind the gutter, which can lead to peeling paint and wood damage.',
+          { html: '<strong>Water against your walls:</strong> Runoff splashing onto stucco, siding, and trim.' },
+          { html: '<strong>Moisture near the foundation:</strong> Water collecting at the base of the house rather than being carried away from it.' },
+          { html: '<strong>Soil and landscape erosion:</strong> Washed-out gravel beds, exposed roots, and channels cut along the drip line.' },
+          { html: '<strong>Fascia deterioration:</strong> Repeated wetting of the fascia boards behind the gutter, which can lead to peeling paint and wood damage.' },
         ],
       },
       {
