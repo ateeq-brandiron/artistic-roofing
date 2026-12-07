@@ -1765,7 +1765,7 @@ const blogPosts = [
       },
       {
         type: 'p',
-        text: 'At Artistic Roofing Systems, LLC & Su Casa Builders Inc., we\'d rather you know what\'s happening on your roof than have to guess. Whether your roof is showing its age, has cracked or displaced tiles, or has taken years of sun, wind, and weather, knowing the steps ahead makes the project easier to plan around.',
+        html: 'At <a href="https://artisticroofingllc.com/" rel="noopener noreferrer">Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc.</a>, we\'d rather you know what\'s happening on your roof than have to guess. Whether your roof is showing its age, has cracked or displaced tiles, or has taken years of sun, wind, and weather, knowing the steps ahead makes the project easier to plan around.',
       },
       {
         type: 'p',
@@ -1783,7 +1783,7 @@ const blogPosts = [
           'Every replacement starts with an inspection. We don\'t quote a roof we haven\'t seen.',
           'Your estimate covers material options, gutter options, and which warranties apply to your project.',
           'A full replacement includes tearing off the old roof down to the decking so we can check the wood underneath.',
-          'Underlayment and flashing do much of the waterproofing for a tile or metal roof. The tile or metal protects the underlayment from UV exposure and weathering.',
+          'Underlayment and flashing do much of the waterproofing for a tile or a metal roof. The tile or metal protects the underlayment from UV exposure and weathering.',
           'Cleanup is part of the job, and we go over the finished work with you before we call it done.',
         ],
       },
@@ -1835,7 +1835,7 @@ const blogPosts = [
       { type: 'h2', text: 'Phase 2: Choosing Your Roofing System' },
       {
         type: 'p',
-        text: 'Roofs in Sierra Vista deal with intense sun and UV exposure, long stretches of heat, wide day-to-night temperature swings, high winds, and seasonal heavy rain. The material matters, but so does how well the whole system fits your home\'s structure, roof slope, style, and budget. Here\'s a look at the roofing systems we install on replacement projects:',
+        html: "Roofs in Sierra Vista deal with intense sun and UV exposure, long stretches of heat, wide day-to-night temperature swings, high winds, and seasonal heavy rain. The material matters, but so does how well the whole system fits your home's structure, roof slope, style, and budget. Here's a look at <a href='/services'>the roofing systems we install</a> on replacement projects:",
       },
       {
         type: 'table',
@@ -1882,7 +1882,7 @@ const blogPosts = [
       },
       {
         type: 'p',
-        html: 'If you\'d like another perspective on this stage, Owens Corning, a roofing materials manufacturer, publishes a <a href="https://www.owenscorning.com/en-us/roofing/education/roof-replacement-process" target="_blank" rel="noopener noreferrer">homeowner overview of the roofing process</a> that walks through a similar sequence.',
+        html: 'If you\'d like another perspective on this stage, Owens Corning, a roofing materials manufacturer, publishes a <a href="https://www.owenscorning.com/en-us/roofing/blog/what-to-expect" target="_blank" rel="noopener noreferrer">homeowner overview of the roofing process</a> that walks through a similar sequence.',
       },
       { type: 'h2', text: 'Phase 4: Installation' },
       {
@@ -1917,11 +1917,11 @@ const blogPosts = [
       { type: 'h2', text: 'Working With a Local Roofing Company' },
       {
         type: 'p',
-        html: "You have choices when it comes to roofers in Sierra Vista. Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc. serves Sierra Vista and surrounding areas, which means we're close by when you have a question, need a follow-up visit, or want to talk through warranty coverage down the road. Throughout the project, we keep you updated on what's happening on your roof so you're never left wondering.",
+        html: "You have choices when it comes to roofers in Sierra Vista. <a href='/about'>Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc.</a> serves Sierra Vista and surrounding areas, which means we're close by when you have a question, need a follow-up visit, or want to talk through warranty coverage down the road. Throughout the project, we keep you updated on what's happening on your roof so you're never left wondering.",
       },
       {
         type: 'p',
-        html: "For more on how we work and what sets us apart, see <a href='/about'>why homeowners choose Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc.</a>",
+        html: "For more on how we work and what sets us apart, see <a href='/blog/why-choose-artistic-roofing-systems'>why homeowners choose Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc.</a>",
       },
       { type: 'h2', text: 'Frequently Asked Questions: Common Questions About the Roof Replacement Process' },
       { type: 'h3', text: 'How long does a roof replacement take?' },
