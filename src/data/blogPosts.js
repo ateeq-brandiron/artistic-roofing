@@ -1829,6 +1829,15 @@ const blogPosts = [
         text: 'Roofs in Sierra Vista deal with intense sun and UV exposure, long stretches of heat, wide day-to-night temperature swings, high winds, and seasonal heavy rain. The material matters, but so does how well the whole system fits your home\'s structure, roof slope, style, and budget.',
       },
       {
+        type: 'table',
+        head: ['Roofing system', 'Where it\'s used', 'What to consider'],
+        rows: [
+          ['Tile (clay or concrete)', 'Pitched roofs where the framing is designed to carry tile\'s weight', 'Tile is heavy. The underlayment beneath it is the main water barrier, so its condition matters as much as the tile itself.'],
+          ['Asphalt shingles (architectural)', 'Pitched roofs on a wide range of home styles', 'Available in many colors and profiles. Wind and fire ratings vary by product, so we review the manufacturer\'s ratings with you.'],
+          ['Modified bitumen (smooth or granular torch-down)', 'Flat and low-slope areas, including porches, carports, additions, and commercial roofs', 'Drainage needs to be right before installation. On some systems, a roof coating may be applied as a protective layer against UV exposure and weathering.'],
+        ],
+      },
+      {
         type: 'tip',
         text: 'A note on switching to tile: Going from shingles to tile adds significant weight. Before we recommend that change, the existing trusses and framing need to be evaluated. If they weren\'t designed for the added load, substantial structural modifications may be necessary, and we\'ll explain what that would involve before you decide.',
       },
@@ -1862,6 +1871,10 @@ const blogPosts = [
         type: 'p',
         text: 'If we find damaged or deteriorated decking, we\'ll show you what we found and explain the repair before the new roof goes on. If the problem extends past the decking into the framing, it may need further evaluation before work continues.',
       },
+      {
+        type: 'p',
+        html: 'If you\'d like another perspective on this stage, Owens Corning, a roofing materials manufacturer, publishes a <a href="https://www.owenscorning.com/en-us/roofing/education/roof-replacement-process" target="_blank" rel="noopener noreferrer">homeowner overview of the roofing process</a> that walks through a similar sequence.',
+      },
       { type: 'h2', text: 'Phase 4: Installation' },
       {
         type: 'p',
@@ -1870,10 +1883,10 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Underlayment. This is the water-resistant barrier installed over the decking. On a tile roof, it\'s the primary waterproofing layer, and the tile protects it from sun and weather. On a shingle roof, it\'s a secondary layer beneath the shingles.',
+          'Underlayment. This is the water-resistant barrier installed over the decking. On a tile roof, it\'s the primary waterproofing layer, and the tile protects it from sun and weather. On a shingle roof, it\'s a secondary layer beneath the shingles. If a tile is cracked or displaced, the underlayment underneath can be exposed to the elements until a repair can be done, which is why both layers need to be installed correctly and maintained over time.',
           'Flashing. Where the roof meets a wall, chimney, skylight, or vent, water has more places to work its way in. Flashing is the metal installed at these transitions to direct water away from the joint and onto the roof surface.',
           'Valleys. A valley is the channel formed where two roof slopes meet. Because water from both slopes drains through it, a valley carries more runoff than almost any other part of the roof. We line valleys with a waterproof underlayment and finish them following the manufacturer\'s installation specifications.',
-          'The roofing surface. Shingles go down in straight, overlapping courses, or tiles are set and fastened row by row.',
+          'The roofing surface. Shingles go down in straight, overlapping courses, or tiles are set and fastened row by row. This is the stage where you\'ll see the look of your home change.',
           'Ventilation. Attic ventilation helps release built-up heat and moisture and can help reduce heat stress on roofing materials.',
           'Gutters (if included). New gutters are sloped toward the downspouts so water drains off the roof and away from your home.',
         ],
@@ -1886,7 +1899,7 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Magnetic sweep: We run magnetic sweepers over the yard, driveway, and work areas to pick up loose nails.',
+          'Magnetic sweep: We run magnetic sweepers over the yard, driveway, and work areas to pick up loose nails. We\'re thorough, but it\'s still worth keeping an eye out, especially in areas where kids, pets, or tires travel.',
           'Debris removal: Old roofing material is hauled away and disposed of.',
           'Quality check: An experienced supervisor walks the roof and checks the flashing, edges, seals, and finish against our installation standards and the manufacturer\'s specifications.',
           'Walkthrough with you: We\'ll go over the finished work, answer your questions, and make sure you know who to call if anything comes up after the job is done.',
@@ -1895,7 +1908,7 @@ const blogPosts = [
       { type: 'h2', text: 'Working With a Local Roofing Company' },
       {
         type: 'p',
-        html: "Artistic Roofing Systems, LLC serves Sierra Vista and surrounding areas, which means we're close by when you have a question, need a follow-up visit, or want to talk through warranty coverage down the road. Throughout the project, we keep you updated on what's happening on your roof so you're never left wondering. <a href='/contact'>Contact us</a> to schedule a roof inspection.",
+        html: "Artistic Roofing Systems, LLC serves Sierra Vista and surrounding areas, which means we're close by when you have a question, need a follow-up visit, or want to talk through warranty coverage down the road. Throughout the project, we keep you updated on what's happening on your roof so you're never left wondering. <a href='/contact'>Contact us</a> to schedule a roof inspection. For more on how we work and what sets us apart, see <a href='/about'>why homeowners choose Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc.</a>",
       },
       { type: 'h2', text: 'Frequently Asked Questions: Common Questions About the Roof Replacement Process' },
       { type: 'h3', text: 'How long does a roof replacement take?' },
