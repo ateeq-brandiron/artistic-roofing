@@ -1765,7 +1765,7 @@ const blogPosts = [
       },
       {
         type: 'p',
-        text: 'At Artistic Roofing Systems, LLC, we\'d rather you know what\'s happening on your roof than have to guess. Whether your roof is showing its age, has cracked or displaced tiles, or has taken years of sun, wind, and weather, knowing the steps ahead makes the project easier to plan around.',
+        text: 'At Artistic Roofing Systems, LLC & Su Casa Builders Inc., we\'d rather you know what\'s happening on your roof than have to guess. Whether your roof is showing its age, has cracked or displaced tiles, or has taken years of sun, wind, and weather, knowing the steps ahead makes the project easier to plan around.',
       },
       {
         type: 'p',
@@ -1823,10 +1823,14 @@ const blogPosts = [
           'Warranty information: the manufacturer\'s warranty on your materials and our workmanship standards, including what each one does and doesn\'t cover.',
         ],
       },
+      {
+        type: 'p',
+        html: "If you're still in the budgeting stage, our guide to <a href='/blog/sierra-vista-roof-replacement-cost'>roof replacement costs in Sierra Vista</a> explains what affects the price of a new roof.",
+      },
       { type: 'h2', text: 'Phase 2: Choosing Your Roofing System' },
       {
         type: 'p',
-        text: 'Roofs in Sierra Vista deal with intense sun and UV exposure, long stretches of heat, wide day-to-night temperature swings, high winds, and seasonal heavy rain. The material matters, but so does how well the whole system fits your home\'s structure, roof slope, style, and budget.',
+        text: 'Roofs in Sierra Vista deal with intense sun and UV exposure, long stretches of heat, wide day-to-night temperature swings, high winds, and seasonal heavy rain. The material matters, but so does how well the whole system fits your home\'s structure, roof slope, style, and budget. Here\'s a look at the roofing systems we install on replacement projects:',
       },
       {
         type: 'table',
@@ -1883,12 +1887,12 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          'Underlayment. This is the water-resistant barrier installed over the decking. On a tile roof, it\'s the primary waterproofing layer, and the tile protects it from sun and weather. On a shingle roof, it\'s a secondary layer beneath the shingles. If a tile is cracked or displaced, the underlayment underneath can be exposed to the elements until a repair can be done, which is why both layers need to be installed correctly and maintained over time.',
-          'Flashing. Where the roof meets a wall, chimney, skylight, or vent, water has more places to work its way in. Flashing is the metal installed at these transitions to direct water away from the joint and onto the roof surface.',
+          'Underlayment. This is the water-resistant or moisture barrier installed over the decking. On a tile roof, it\'s the primary waterproofing layer, and the tile protects it from sun and weather. On a shingle roof, it\'s a secondary layer beneath the shingles. If a tile is cracked or displaced, the underlayment underneath can be exposed to the elements until a repair can be done, which is why both layers need to be installed correctly and maintained over time.',
+          'Flashing. Where the roof meets a wall, chimney, skylight, or vent, water has more places to work its way in. Flashing is the metal installed at these transitions to direct water away from the joint and onto the roof surface. We install it following the manufacturer\'s installation specifications.',
           'Valleys. A valley is the channel formed where two roof slopes meet. Because water from both slopes drains through it, a valley carries more runoff than almost any other part of the roof. We line valleys with a waterproof underlayment and finish them following the manufacturer\'s installation specifications.',
           'The roofing surface. Shingles go down in straight, overlapping courses, or tiles are set and fastened row by row. This is the stage where you\'ll see the look of your home change.',
-          'Ventilation. Attic ventilation helps release built-up heat and moisture and can help reduce heat stress on roofing materials.',
-          'Gutters (if included). New gutters are sloped toward the downspouts so water drains off the roof and away from your home.',
+          'Ventilation. Attic ventilation helps release built-up heat and moisture. Balanced ventilation can help reduce heat stress on roofing materials and the structure underneath.',
+          'Gutters (if included). New gutters are sloped toward the downspouts so water drains off the roof and away from your home. 5-inch gutters are installed with 2x3-inch downspouts, and 6-inch gutters are installed with 3x4-inch downspouts.',
         ],
       },
       { type: 'h2', text: 'Phase 5: Cleanup and Final Walkthrough' },
@@ -1908,7 +1912,11 @@ const blogPosts = [
       { type: 'h2', text: 'Working With a Local Roofing Company' },
       {
         type: 'p',
-        html: "Artistic Roofing Systems, LLC serves Sierra Vista and surrounding areas, which means we're close by when you have a question, need a follow-up visit, or want to talk through warranty coverage down the road. Throughout the project, we keep you updated on what's happening on your roof so you're never left wondering. <a href='/contact'>Contact us</a> to schedule a roof inspection. For more on how we work and what sets us apart, see <a href='/about'>why homeowners choose Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc.</a>",
+        html: "You have choices when it comes to roofers in Sierra Vista. Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc. serves Sierra Vista and surrounding areas, which means we're close by when you have a question, need a follow-up visit, or want to talk through warranty coverage down the road. Throughout the project, we keep you updated on what's happening on your roof so you're never left wondering.",
+      },
+      {
+        type: 'p',
+        html: "For more on how we work and what sets us apart, see <a href='/about'>why homeowners choose Artistic Roofing Systems, LLC &amp; Su Casa Builders Inc.</a>",
       },
       { type: 'h2', text: 'Frequently Asked Questions: Common Questions About the Roof Replacement Process' },
       { type: 'h3', text: 'How long does a roof replacement take?' },
@@ -1924,7 +1932,7 @@ const blogPosts = [
       { type: 'h3', text: 'Should I replace my gutters at the same time as my roof?' },
       {
         type: 'p',
-        text: "It's often worth considering. Replacing gutters during a roof replacement lets us make sure the drip edge, flashing, and new gutters work together as one drainage system. We install 5-inch gutters with 2x3-inch downspouts and 6-inch gutters with 3x4-inch downspouts, and we'll recommend a size based on your roof's water runoff.",
+        text: "It's often worth considering. Replacing gutters during a roof replacement lets us make sure the drip edge, flashing, and new gutters work together as one drainage system, instead of fitting new roof edges to older gutters. We install 5-inch gutters with 2x3-inch downspouts and 6-inch gutters with 3x4-inch downspouts, and we'll recommend a size based on your roof's water runoff.",
       },
       { type: 'h3', text: 'What happens if it rains during the installation?' },
       {
@@ -1934,7 +1942,11 @@ const blogPosts = [
       { type: 'h3', text: 'How do I know if I need a full replacement or just a repair?' },
       {
         type: 'p',
-        html: "During the inspection, we look at the age of the roofing materials and how widespread the damage is. If the roof is in good overall condition and the damage is limited to one area, a repair may be enough. If the materials are near the end of their service life or the underlayment is deteriorating across large sections, we'll usually recommend a replacement. <a href='/contact'>Contact Artistic Roofing Systems LLC</a> to schedule a roof inspection.",
+        html: "During the inspection, we look at the age of the roofing materials and how widespread the damage is. If the roof is in good overall condition and the damage is limited to one area, a repair may be enough. If the materials are near the end of their service life or the underlayment is deteriorating across large sections, we'll usually recommend a replacement, because repeated repairs on a roof in that condition tend to address symptoms rather than the underlying problem. Our guide to <a href='/blog/signs-you-need-a-new-roof-sierra-vista'>signs your roof may be failing</a> covers what to look for.",
+      },
+      {
+        type: 'p',
+        html: "If your roof is due for replacement, or you're not sure whether it is, we can take a look and walk you through your options. <a href='/contact'>Contact Artistic Roofing Systems LLC</a> to schedule a roof inspection.",
       },
     ],
   },
