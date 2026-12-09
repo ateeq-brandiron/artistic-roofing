@@ -14,7 +14,7 @@ const services = [
     desc: 'We provide both residential and light commercial roof replacement using materials suited for Arizona\'s climate. From asphalt shingles to concrete tile, every roof is installed with close attention to underlayment integrity, ventilation, and professional finishing.',
   },
   {
-    bg: '/img/Frame%202147223416.png',
+    bg: '/img/homepage/roof-repairs.jpg',
     title: 'Roof Repairs and Preventive Maintenance',
     desc: 'Our technicians address leaks, wind-blown shingles, and wear from aging materials or heavy rain. We recommend roof inspections every 3 to 4 years and annual checkups for roofs older than 15 years. Regular maintenance helps identify small issues early and extends the life of your roofing system.',
   },
