@@ -19,7 +19,7 @@ const services = [
     desc: 'Our technicians address leaks, wind-blown shingles, and wear from aging materials or heavy rain. We recommend roof inspections every 3 to 4 years and annual checkups for roofs older than 15 years. Regular maintenance helps identify small issues early and extends the life of your roofing system.',
   },
   {
-    bg: '/img/Frame%202147223417.png',
+    bg: '/img/homepage/roof-coatings.jpg',
     title: 'Roof Coatings and Restoration',
     desc: 'For low-slope or flat roofs, Artistic Roofing offers Polyglass-certified coatings designed to extend roof life and improve performance. This affordable maintenance service is recommended every 3 to 5 years to help maintain waterproofing, energy efficiency, and overall durability in Arizona\'s climate.',
   },
