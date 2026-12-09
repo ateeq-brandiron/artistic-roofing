@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 
 const services = [
   {
-    bg: '/img/Frame%202147223409.png',
+    bg: '/img/homepage/new-construction.jpg',
     title: 'New Construction Roofing',
     desc: 'Our roofing team partners with builders, homeowners, and businesses to install high-quality systems for new construction projects. We offer a range of materials, including tile, shingle, metal, and low-slope roofing, applying manufacturer-approved methods to ensure strength and longevity.',
   },
