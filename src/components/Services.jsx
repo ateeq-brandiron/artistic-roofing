@@ -9,7 +9,7 @@ const services = [
     desc: 'Our roofing team partners with builders, homeowners, and businesses to install high-quality systems for new construction projects. We offer a range of materials, including tile, shingle, metal, and low-slope roofing, applying manufacturer-approved methods to ensure strength and longevity.',
   },
   {
-    bg: '/img/Frame%202147223415.png',
+    bg: '/img/homepage/roof-replacement.jpg',
     title: 'Roof Replacement',
     desc: 'We provide both residential and light commercial roof replacement using materials suited for Arizona\'s climate. From asphalt shingles to concrete tile, every roof is installed with close attention to underlayment integrity, ventilation, and professional finishing.',
   },
