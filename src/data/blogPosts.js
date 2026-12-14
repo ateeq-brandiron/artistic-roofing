@@ -1950,6 +1950,181 @@ const blogPosts = [
       },
     ],
   },
+
+  // ── Dec 2026 ────────────────────────────────────────────────────────────────
+
+  {
+    id: 'roof-maintenance-sierra-vista',
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'How often should I have my roof inspected in Sierra Vista?', acceptedAnswer: { '@type': 'Answer', text: 'We recommend a professional inspection at least once a year, ideally in the fall after the summer heat and storms. For roofs more than about 10 years old, inspections in both spring and fall give you a better chance of catching age-related wear early. It\'s also worth scheduling one after any storm with high winds or hail.' } },
+        { '@type': 'Question', name: 'Can I power wash my tile roof to get rid of dirt?', acceptedAnswer: { '@type': 'Answer', text: 'We advise against it. High-pressure water can crack or dislodge tiles and push water past them toward the underlayment. Walking on tile can crack it, too. If debris needs to come off the roof, it\'s safest to have a professional handle it.' } },
+        { '@type': 'Question', name: 'Why are there granules in my gutters?', acceptedAnswer: { '@type': 'Answer', text: 'Some granule loss is normal on new shingle roofs as loose surface granules wash off. A significant amount in your gutters or at the bottom of downspouts can indicate the shingles are wearing and starting to deteriorate. An inspection can tell you whether a repair makes sense or whether the roof is approaching replacement.' } },
+        { '@type': 'Question', name: 'What is the best roofing material for the Sierra Vista climate?', acceptedAnswer: { '@type': 'Answer', text: 'There isn\'t one right answer for every home. Tile, asphalt shingle, metal, and low-slope systems each perform differently depending on the roof\'s slope, the home\'s structure, your budget, and how much maintenance you want to take on. We\'re glad to walk you through the options for your home.' } },
+      ],
+    },
+    title: 'Maintaining Your Roof in Sierra Vista: Seasonal Tips for Homeowners',
+    category: 'Maintenance',
+    date: '2026-12-14',
+    author: 'Artistic Roofing Systems',
+    excerpt:
+      "Sierra Vista's sun, temperature swings, and monsoon season all wear on your roof. Here's what to check each season — and when to call a professional.",
+    image: '/img/blog/roof-maintenance-sierra-vista.png',
+    body: [
+      {
+        type: 'p',
+        text: "Owning a home in Sierra Vista means living with high-desert conditions. We get mountain views and generally milder summers than Tucson, but roofs here still work hard. They deal with strong sun most of the year, wide temperature fluctuations between afternoon and night, gusty winds, and seasonal rain, from fast summer storms to the longer, steadier rains of winter.",
+      },
+      {
+        type: 'p',
+        html: "A well-installed roof is built to handle those conditions, but it still needs attention. Most problems start small: a slipped tile, a cracked bead of sealant, a gutter packed with debris. Caught early, they're usually simpler to deal with. At <a href='/about'>Artistic Roofing Systems, LLC</a>, we'd rather you never have to think about your roof. That comes down to a few habits spread across the year.",
+      },
+      { type: 'h2', text: 'Key Takeaways' },
+      {
+        type: 'ul',
+        items: [
+          'Do your own checks from the ground. Binoculars and a walk around the house will show you a lot. Leave walking on the roof to a professional, since tile can crack underfoot and falls are a real risk.',
+          'Clear gutters and downspouts in spring and fall so water can drain as designed.',
+          'Have flashing and sealant checked after summer. Heat and UV are hard on sealants around vents, chimneys, and walls.',
+          'Know your roof type. Tile, shingle, metal, and low-slope roofs each show wear differently.',
+          'Schedule a professional inspection at least once a year, and after any storm with high winds or hail.',
+        ],
+      },
+      { type: 'h2', text: "How Sierra Vista's Climate Affects Your Roof" },
+      {
+        type: 'ul',
+        items: [
+          { html: '<strong>Sun and UV exposure:</strong> Over time, UV breaks down asphalt shingles, roof coatings, and any underlayment that\'s left exposed. On shingles, that shows up as brittleness, cracking, and granule loss. On coated low-slope roofs, it shows up as a coating that thins and cracks.' },
+          { html: '<strong>Temperature swings:</strong> Hot afternoons and cool desert nights make roofing materials expand and contract. Over the years, that movement can loosen fasteners and wear out the sealants around flashing and roof penetrations.' },
+          { html: '<strong>Wind:</strong> High winds can lift shingle edges, shift tiles, and loosen metal panels or flashing.' },
+          { html: '<strong>Seasonal rain and hail:</strong> Summer monsoon storms can drop a lot of water in a short time, which tests gutters and drainage. Winter rains are slower and steadier, so they can reveal small openings a quick storm might miss. Hail, when it comes, can damage roofing materials directly.' },
+        ],
+      },
+      { type: 'h2', text: 'Spring: Check for Winter Wear Before the Heat' },
+      {
+        type: 'p',
+        text: "Spring in the shadow of the Huachucas is a good window to look for anything winter left behind and to get gutters ready before summer.",
+      },
+      { type: 'h3', text: 'Look at Your Roof From the Ground' },
+      {
+        type: 'p',
+        text: "You don't need a ladder for a first look. Walk around the house, ideally with binoculars, and watch for:",
+      },
+      {
+        type: 'ul',
+        items: [
+          { html: '<strong>Tile roofs:</strong> Cracked, slipped, or missing tiles. On a tile roof, the tile is the outer layer, while the underlayment beneath it does much of the waterproofing work. A gap in the tile can expose that underlayment to sun and weather, which can speed up its deterioration.' },
+          { html: '<strong>Shingle roofs:</strong> "Bald" or shiny patches where the protective granules have worn away, and edges that curl or lift. These can be signs a shingle is nearing the end of its service life.' },
+          { html: '<strong>Low-slope (flat) roof sections:</strong> On porches, carports, additions, or other flat areas you can see safely, look for cracked or peeling coating, debris collected near drains, and spots where water appears to sit after rain.' },
+        ],
+      },
+      { type: 'h3', text: 'Clean the Gutters and Downspouts' },
+      {
+        type: 'p',
+        html: "Whatever size your gutters are, they only work when they're clear. Pine needles, leaves, and wind-blown dust can build up into dams. During a heavy rain, a clogged gutter can overflow and send water toward the fascia and eaves, which over time can contribute to wood deterioration. Artistic Roofing installs 5-inch gutters with 2×3-inch downspouts and 6-inch gutters with 3×4-inch downspouts. If you're wondering which size fits your home, our guide to <a href='/blog/5-inch-vs-6-inch-gutters-sierra-vista'>5-inch vs. 6-inch gutters in Sierra Vista</a> walks through the differences.",
+      },
+      { type: 'h2', text: 'Summer: Watch the Heat and the Drainage' },
+      { type: 'h3', text: 'Keep an Eye on Attic Heat and Ventilation' },
+      {
+        type: 'p',
+        text: "Roof ventilation lets hot air escape the attic, which helps reduce heat buildup under the roof deck. If your home feels unusually hot or your AC seems to run nonstop, ventilation is one of several things worth checking, along with insulation and the cooling system itself. One easy step you can take: make sure your soffit vents aren't blocked by insulation, debris, or bird nests.",
+      },
+      { type: 'h3', text: 'Do a Walkaround After Strong Storms' },
+      {
+        type: 'p',
+        text: "Wait until a storm has fully passed before heading outside. Once it's safe, take a lap around the property and look for:",
+      },
+      {
+        type: 'ul',
+        items: [
+          'Pieces of shingle, tile, or flashing in the yard',
+          'Tiles or metal panels that look shifted or lifted',
+          'Damage from fallen branches or hail, especially on flat roof sections',
+        ],
+      },
+      {
+        type: 'tip',
+        text: "Stay off a wet roof. If something looks off, give us a call and we'll come take a look.",
+      },
+      { type: 'h2', text: 'Fall: Seal Things Up After Summer' },
+      { type: 'h3', text: 'Check the Flashing and Sealant' },
+      {
+        type: 'p',
+        text: "Flashing is the metal that directs water away from vulnerable spots: chimneys, vents, skylights, and places where the roof meets a wall. The sealant around these areas can dry out and crack after a long summer. Cracked or peeling sealant should be addressed promptly, because these transitions are common places for water to find a path in. Since it's detail work at height, it's best handled during a professional inspection.",
+      },
+      { type: 'h3', text: 'Clear Away Debris' },
+      {
+        type: 'p',
+        text: "Wind carries leaves, needles, and dust onto the roof all summer. Piles of debris hold moisture against roofing materials and can block valleys. On low-slope roofs, debris can also clog drains and scuppers, which keeps water from draining as designed. If water regularly stands on a flat roof section after rain, that usually points to a drainage or slope issue that should be evaluated.",
+      },
+      { type: 'h2', text: 'Winter: Watch During the Steady Rains' },
+      {
+        type: 'p',
+        text: "Heavy snow is uncommon here, but freezing nights and long, soaking winter rains are not. Those slower rains can find small openings that a fast-moving summer storm might not. If a ceiling or wall stain shows up, don't assume it's the roof. In many homes, plumbing, HVAC condensate lines, pool solar lines, or solar water heater lines run through or near the attic, and any of them can leave a similar stain. Having the area inspected is the reliable way to find the actual source.",
+      },
+      { type: 'h2', text: 'Maintenance Priorities by Roof Type' },
+      {
+        type: 'table',
+        head: ['Roof Type', 'Maintenance Focus', 'Warning Signs'],
+        rows: [
+          ['Tile', 'Keeping tiles seated so the underlayment stays protected', 'Cracked, slipped, or missing tiles; debris in valleys'],
+          ['Asphalt shingle', 'Granule retention and secure edges', 'Curled or lifted edges, bald spots, heavy granules in gutters'],
+          ['Low-slope (modified bitumen, coated)', 'Coating condition and drainage', 'Cracked, peeling, or "alligatored" coating; debris at drains; standing water'],
+          ['Metal', 'Fasteners and panel attachment', 'Rust spots, loose fasteners, panels that shift after high winds'],
+        ],
+      },
+      { type: 'h2', text: 'Why Professional Inspections Matter' },
+      {
+        type: 'p',
+        text: "Ground-level checks catch a lot, but not everything. During an inspection, a roofer can get close to the parts you can't see from the yard:",
+      },
+      {
+        type: 'ul',
+        items: [
+          'The condition of flashing and sealants',
+          'Whether underlayment is exposed beneath broken or slipped tiles',
+          'Signs of problems with the roof decking',
+          'How well the roof drains, including on low-slope sections',
+        ],
+      },
+      {
+        type: 'p',
+        html: "At Artistic Roofing, we look for the small things — a backed-out nail, a lifted shingle, or a coating wearing thin on a flat section — that can often be handled through <a href='/services'>roof repair and maintenance</a> before they lead to bigger problems. Whoever you hire, ask for current certificates of insurance before work begins.",
+      },
+      { type: 'h2', text: 'Frequently Asked Questions: Roof Maintenance in Sierra Vista' },
+      { type: 'h3', text: 'How often should I have my roof inspected in Sierra Vista?' },
+      {
+        type: 'p',
+        text: "We recommend a professional inspection at least once a year, ideally in the fall after the summer heat and storms. For roofs more than about 10 years old, inspections in both spring and fall give you a better chance of catching age-related wear early. It's also worth scheduling one after any storm with high winds or hail.",
+      },
+      { type: 'h3', text: 'Can I power wash my tile roof to get rid of dirt?' },
+      {
+        type: 'p',
+        text: "We advise against it. High-pressure water can crack or dislodge tiles and push water past them toward the underlayment. Walking on tile can crack it, too. If debris needs to come off the roof, it's safest to have a professional handle it.",
+      },
+      { type: 'h3', text: 'Why are there granules in my gutters?' },
+      {
+        type: 'p',
+        text: "Some granule loss is normal on new shingle roofs as loose surface granules wash off. A significant amount in your gutters or at the bottom of downspouts can indicate the shingles are wearing and starting to deteriorate. An inspection can tell you whether a repair makes sense or whether the roof is approaching replacement.",
+      },
+      { type: 'h3', text: 'Does my roof warranty cover maintenance?' },
+      {
+        type: 'p',
+        text: "Generally, no, but terms vary. Manufacturer warranties typically cover defects in the materials, and workmanship warranties typically cover installation. Routine upkeep, like cleaning gutters or fixing minor wind damage, usually falls to the homeowner. Some warranties also include maintenance requirements, so review your specific warranty documents. For homeowners who choose a full roof replacement, Artistic Roofing Systems LLC includes an annual roof inspection for the first two years.",
+      },
+      { type: 'h3', text: 'What is the best roofing material for the Sierra Vista climate?' },
+      {
+        type: 'p',
+        text: "There isn't one right answer for every home. Tile, asphalt shingle, metal, and low-slope systems each perform differently depending on the roof's slope, the home's structure, your budget, and how much maintenance you want to take on. If you're considering switching from a lighter material to tile, we need to evaluate the existing framing first. We're glad to walk you through the options for your home.",
+      },
+      {
+        type: 'p',
+        html: "If it's been more than a year since anyone looked at your roof, now is a good time. <a href='/contact'>Schedule a roof inspection with Artistic Roofing</a>, and we'll walk you through what we find.",
+      },
+    ],
+  },
 ];
 
 export default blogPosts;
