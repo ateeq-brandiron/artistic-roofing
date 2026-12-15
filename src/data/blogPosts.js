@@ -2170,7 +2170,7 @@ const blogPosts = [
     date: '2026-12-15',
     author: 'Artistic Roofing Systems',
     excerpt: 'Explore the benefits of roof coating restoration for low slope roofs. Extend roof life, improve energy efficiency, and stop leaks with Artistic Roofing Systems.',
-    image: '/img/blog/roof-coating-restoration-low-slope.png',
+    image: '/img/blog/roof-coating-restoration-low-slope.webp',
     body: [
       {
         type: 'p',
