@@ -2193,11 +2193,11 @@ const blogPosts = [
       {
         type: 'ol',
         items: [
-          '<strong>Inspection.</strong> We check the roof\'s overall condition and look for trapped moisture. Wet insulation should be removed and replaced before coating, because sealing moisture into a roof can contribute to deterioration underneath.',
-          '<strong>Surface preparation.</strong> The roof is cleaned thoroughly so the coating can bond properly.',
-          '<strong>Repairs and detail work.</strong> Seams and penetrations such as vents, pipes, and skylights are sealed and reinforced as needed. These areas need the most attention on a low-slope roof.',
-          '<strong>Primer, where needed.</strong> Some coatings and existing surfaces call for a primer to improve adhesion.',
-          '<strong>Coating application.</strong> The coating is applied by sprayer or roller to a specified thickness, measured in mils, following the manufacturer\'s installation specifications.',
+          { html: '<strong>Inspection.</strong> We check the roof\'s overall condition and look for trapped moisture. Wet insulation should be removed and replaced before coating, because sealing moisture into a roof can contribute to deterioration underneath.' },
+          { html: '<strong>Surface preparation.</strong> The roof is cleaned thoroughly so the coating can bond properly.' },
+          { html: '<strong>Repairs and detail work.</strong> Seams and penetrations such as vents, pipes, and skylights are sealed and reinforced as needed. These areas need the most attention on a low-slope roof.' },
+          { html: '<strong>Primer, where needed.</strong> Some coatings and existing surfaces call for a primer to improve adhesion.' },
+          { html: '<strong>Coating application.</strong> The coating is applied by sprayer or roller to a specified thickness, measured in mils, following the manufacturer\'s installation specifications.' },
         ],
       },
       { type: 'h2', text: 'Why Low-Slope Roofs Need Special Attention' },
@@ -2227,10 +2227,10 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          '<strong>Lower upfront cost in many cases.</strong> Coating avoids tear-off and disposal, so it often costs less than replacement. Actual pricing depends on roof size, condition, needed repairs, and the product used. We\'ll give you specific numbers after an inspection.',
-          '<strong>A reflective surface.</strong> Many coatings are white or light-colored and reflect more sunlight than dark roofing, which can reduce the heat the roof absorbs. How much that affects indoor temperatures depends on your insulation, building, and cooling system.',
-          '<strong>Fewer exposed seams.</strong> The coating covers seams on the existing surface that would otherwise be exposed to weathering.',
-          '<strong>Less waste and disruption.</strong> Without a tear-off, less material heads to the landfill and the work is quieter.',
+          { html: '<strong>Lower upfront cost in many cases.</strong> Coating avoids tear-off and disposal, so it often costs less than replacement. Actual pricing depends on roof size, condition, needed repairs, and the product used. We\'ll give you specific numbers after an inspection.' },
+          { html: '<strong>A reflective surface.</strong> Many coatings are white or light-colored and reflect more sunlight than dark roofing, which can reduce the heat the roof absorbs. How much that affects indoor temperatures depends on your insulation, building, and cooling system.' },
+          { html: '<strong>Fewer exposed seams.</strong> The coating covers seams on the existing surface that would otherwise be exposed to weathering.' },
+          { html: '<strong>Less waste and disruption.</strong> Without a tear-off, less material heads to the landfill and the work is quieter.' },
         ],
       },
       { type: 'h2', text: 'Silicone vs. Acrylic Coatings' },
