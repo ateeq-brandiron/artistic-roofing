@@ -32,7 +32,7 @@ export default function Hero() {
             to="/contact"
             className="btn-dark"
             style={{
-              alignSelf: 'flex-start',
+              alignSelf: 'center',
               display: 'inline-flex',
               alignItems: 'center',
               justifyContent: 'center',
