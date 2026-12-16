@@ -32,20 +32,8 @@ export default function Hero() {
             </h1>
           </div>
 
-          {/* Right – paragraph + CTA */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 30, flex: '1 1 300px', maxWidth: 620 }}>
-            <p style={{
-              fontFamily: 'Outfit, sans-serif',
-              fontWeight: 500,
-              fontSize: 'clamp(16px, 1.7vw, 19px)',
-              lineHeight: '165%',
-              color: '#fff',
-              margin: 0,
-              alignSelf: 'stretch',
-            }}>
-              At Artistic Roofing Systems, we bring quality craftsmanship and long-lasting protection to homes and commercial properties throughout Cochise County. Whether you need a quick repair, a complete roof replacement, or seamless gutter installation. We are deeply rooted in Sierra Vista and serving communities across Cochise County, we treat every property like it's our own.
-            </p>
-
+          {/* Right – CTA only */}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 30, flex: '0 0 auto' }}>
             <Link
               to="/contact"
               className="btn-dark"
