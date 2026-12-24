@@ -27,7 +27,7 @@ export default function Hero() {
             color: '#fff',
             margin: 0,
           }}>
-            Artistic Roofing Systems LLC
+            Artistic Roofing<br />Systems LLC
           </h1>
           <Link
             to="/contact"
