@@ -374,7 +374,7 @@ const blogPosts = [
       { type: 'h3', text: 'Tile Roof Expertise (TRI Certification)' },
       {
         type: 'p',
-        text: "Many Cochise County homes have tile roofs — durable, but heavy and complex to work on. Artistic Roofing is TRI Certified, meaning we've had specialized training on tile installation from manufacturers like Westlake and Eagle Roofing Products. That covers how to walk on tile without cracking it, how underlayment needs to be layered, and how battens and fasteners need to be spaced to shed water correctly in high wind.",
+        text: "Many Cochise County homes have tile roofs — durable, but heavy and complex to work on. Artistic Roofing is TRI Certified, meaning we've had specialized training on tile installation from manufacturers like Eagle Roofing Products. That covers how to walk on tile without cracking it, how underlayment needs to be layered, and how battens and fasteners need to be spaced to shed water correctly in high wind.",
       },
       { type: 'h3', text: 'Low-Slope Solutions (Polyglass Certification)' },
       {
@@ -506,7 +506,7 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          { html: '<strong>TRI Certified:</strong> Specialized training on tile installation from manufacturers like Westlake and Eagle Roofing Products — critical for Southeast Arizona homes' },
+          { html: '<strong>TRI Certified:</strong> Specialized training on tile installation from manufacturers like Eagle Roofing Products — critical for Southeast Arizona homes' },
           { html: '<strong>Polyglass Trained:</strong> Specialists in roof coatings and restoration for flat and low-slope roofs, using advanced multi-layer systems' },
         ],
       },

@@ -1,7 +1,7 @@
 const features = [
   { title: 'Expert Team',          desc: 'Over a decade of trusted service in Sierra Vista and Cochise County' },
   { title: 'Licensed & Insured',   desc: 'Licensed, bonded, and insured roofing professionals' },
-  { title: 'Quality Materials',    desc: 'TRI Certified tile installers trained on Westlake and Eagle products' },
+  { title: 'Quality Materials',    desc: 'TRI Certified tile installers trained on Eagle products' },
   { title: 'Warranty Backed',      desc: 'Experienced in Tamko, Owens Corning, and GAF asphalt shingles' },
   { title: 'Local Expertise',      desc: 'Polyglass certified for advanced roof coating systems' },
   { title: 'Transparent Pricing',  desc: 'Committed to integrity, craftsmanship, and clear communication' },
