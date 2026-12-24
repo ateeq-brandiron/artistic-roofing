@@ -2174,7 +2174,7 @@ const blogPosts = [
     body: [
       {
         type: 'p',
-        text: "If your home or building has a low-slope roof, it works differently than a steep-pitched one. Water moves off it slowly, and the surface takes the full force of Southern Arizona's sun, heat, wind, and temperature swings day after day.",
+        text: "If your home or building has a low-slope roof, it works differently than a steep-pitched one. Water moves off it slowly, and the surface takes the brunt of Southern Arizona's sun, heat, wind, and temperature swings day after day.",
       },
       {
         type: 'p',
@@ -2227,7 +2227,7 @@ const blogPosts = [
       {
         type: 'ul',
         items: [
-          { html: '<strong>Lower upfront cost in many cases.</strong> Coating avoids tear-off and disposal, so it often costs less than replacement. Actual pricing depends on roof size, condition, needed repairs, and the product used. We\'ll give you specific numbers after an inspection.' },
+          { html: '<strong>Lower upfront cost in many cases.</strong> Depending on the roof\'s condition, you\'ll need either a full replacement with a tear-off and disposal, or maintenance and a coating. Actual pricing depends on roof size, condition, needed repairs, and the product used. We\'ll give you specific numbers after an inspection.' },
           { html: '<strong>A reflective surface.</strong> Many coatings are white or light-colored and reflect more sunlight than dark roofing, which can reduce the heat the roof absorbs. How much that affects indoor temperatures depends on your insulation, building, and cooling system.' },
           { html: '<strong>Fewer exposed seams.</strong> The coating covers seams on the existing surface that would otherwise be exposed to weathering.' },
           { html: '<strong>Less waste and disruption.</strong> Without a tear-off, less material heads to the landfill and the work is quieter.' },
