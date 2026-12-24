@@ -3,8 +3,10 @@ import { Link } from 'react-router-dom';
 const navLinks = [
   { label: 'Home', path: '/' },
   { label: 'About us', path: '/about' },
-  { label: 'Gallery', path: '/testimonials' },
+  { label: 'Process', path: '/process' },
   { label: 'Services', path: '/services' },
+  { label: 'Blog', path: '/blog' },
+  { label: 'Gallery', path: '/testimonials' },
   { label: 'Contact us', path: '/contact' },
 ];
 
