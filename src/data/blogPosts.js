@@ -2187,7 +2187,7 @@ const blogPosts = [
       },
       {
         type: 'p',
-        html: "It's important to be clear about what a coating is: a protective layer over your existing roof, not a brand-new roof system. The roof underneath still does the work, which is why its condition decides whether coating is a good investment. If you're not sure what your current roof is made of, this <a href='/blog/flat-roof-materials-sierra-vista'>overview of common flat and low-slope roofing materials</a> is a helpful starting point.",
+        html: "It's important to be clear about what a coating is: a protective layer over your existing roof, not a brand-new roof system. The roof underneath still does the work, which is why its condition decides whether coating is a good investment. If you're not sure what your current roof is made of, this <a href='/blog/best-roofing-material-arizona-climate'>overview of common flat and low-slope roofing materials</a> is a helpful starting point.",
       },
       { type: 'h2', text: 'The Main Steps of a Coating Project' },
       {
