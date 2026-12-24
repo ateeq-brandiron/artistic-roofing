@@ -5,10 +5,10 @@ export default function Hero() {
     <section id="hero" style={{
       position: 'relative',
       width: '100%',
-      minHeight: 'max(580px, 56.25vw)',
-      backgroundImage: 'linear-gradient(180deg, rgba(0,0,0,0.00) 30%, rgba(0,0,0,0.18) 65%, rgba(0,0,0,0.38) 100%), url(/img/homepage/home-hero.jpg)',
-      backgroundSize: '100% auto',
-      backgroundPosition: 'center top',
+      minHeight: 'max(520px, 56.25vw)',
+      backgroundImage: 'linear-gradient(180deg, rgba(0,0,0,0.00) 25%, rgba(0,0,0,0.22) 60%, rgba(0,0,0,0.48) 100%), url(/img/homepage/home-hero.jpg)',
+      backgroundSize: 'cover',
+      backgroundPosition: 'center center',
       display: 'flex',
       flexDirection: 'column',
       justifyContent: 'flex-end',
@@ -16,14 +16,12 @@ export default function Hero() {
     }}>
 
       <div style={{ position: 'relative', maxWidth: 1440, margin: '0 auto', width: '100%', padding: 'clamp(60px,8vw,120px) clamp(20px,5vw,76px) clamp(56px,6vw,88px)' }}>
-        {/* Row: left col + right col */}
-        {/* Headline + CTA on the left — house fully visible on the right */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 32, maxWidth: 480 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 32, maxWidth: 'clamp(300px, 70vw, 920px)' }}>
           <h1 style={{
             fontFamily: 'Playfair Display, serif',
             fontWeight: 900,
-            fontSize: 'clamp(36px, 5.2vw, 68px)',
-            lineHeight: '116%',
+            fontSize: 'clamp(38px, 5.4vw, 76px)',
+            lineHeight: '112%',
             color: '#fff',
             margin: 0,
           }}>
