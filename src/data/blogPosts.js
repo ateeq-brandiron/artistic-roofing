@@ -2321,6 +2321,293 @@ const blogPosts = [
       },
     ],
   },
+  {
+    id: 'soffit-fascia-sierra-vista',
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Can I replace just the fascia without replacing the whole roof?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. If the roof is in good shape, rotting fascia can be replaced on its own. We also check the surrounding roof edge, because the water that damaged the fascia may have reached the rafter ends too.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How often should soffit and fascia be inspected?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'We recommend once a year. Spring, ahead of summer heat and the monsoon rains, is a good time to catch cracks, loose panels, and blocked vents.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why is my soffit peeling?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Usually it's long-term UV exposure or moisture trapped behind the finish. Bubbling paint suggests water is getting in, so it's worth having it checked.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does every house have a soffit?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Most homes with a roof overhang do. Homes where the roof ends flush with the walls may not, though they usually still have fascia or trim over the rafter ends.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Will new soffit vents lower my cooling bill?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "They can help by letting heat escape instead of building up above your living space. How much difference it makes depends on your existing vents, insulation, and cooling system, so we look at the whole setup before recommending changes.",
+          },
+        },
+      ],
+    },
+    title: "The Role of Soffit and Fascia in Your Roof's Health: A Sierra Vista Homeowner's Guide",
+    category: 'Maintenance',
+    date: '2026-12-28',
+    author: 'Artistic Roofing Systems',
+    excerpt: "Soffit and fascia protect your rafters and help your attic breathe. Here's what they do, what to watch for, and how Sierra Vista's climate affects them.",
+    image: '/img/blog/soffit-fascia-sierra-vista.png',
+    body: [
+      {
+        type: 'p',
+        text: "Most homeowners notice their shingles, tile, or sagging gutters long before they think about the soffit and fascia. But these two components protect your rafters and help your attic breathe. That's a big job in Cochise County, where roofs face strong UV, long stretches of heat, high winds, and heavy seasonal rain.",
+      },
+      {
+        type: 'p',
+        html: "<a href='/about'>Artistic Roofing Systems LLC</a> has worked on roofs across Sierra Vista and Southeast Arizona for over a decade. Here's what these parts do and what to watch for.",
+      },
+      { type: 'h2', text: 'What Are Soffit and Fascia?' },
+      {
+        type: 'ul',
+        items: [
+          { html: '<strong>Fascia:</strong> Stand in your driveway and look at the roof edge. The horizontal board facing you is the fascia. It covers the rafter ends and gives your gutters something solid to fasten to, so it has to carry their weight when they\'re full of water.' },
+          { html: '<strong>Soffit:</strong> Stand against the house wall and look straight up. The soffit encloses the underside of the eaves. Many are vented with small holes or slots that let air into the attic.' },
+        ],
+      },
+      { type: 'h2', text: 'What Do Soffit and Fascia Do?' },
+      {
+        type: 'ol',
+        items: [
+          { html: '<strong>Attic ventilation.</strong> Vented soffits draw outside air in at the low edge of the roof. As hot air rises, it leaves through ridge or roof vents. That airflow helps keep heat from building up above your living space, which can ease the load on your AC.' },
+          { html: '<strong>Moisture protection.</strong> The fascia shields the rafter ends from rain blowing in at the roof edge, and the soffit closes the gap underneath. Wood that stays damp there can rot and grow mold.' },
+          { html: '<strong>Pest control.</strong> A gap in the soffit or fascia is an easy way in for birds, bats, wasps, and rodents. That\'s why soffit and fascia are often described as a first line of defense against pests, not just trim.' },
+          { html: '<strong>Gutter support.</strong> Artistic Roofing installs 5-inch gutters with 2x3-inch downspouts and 6-inch gutters with 3x4-inch downspouts. Both rely on solid fascia to carry water away from your walls and foundation.' },
+        ],
+      },
+      { type: 'h2', text: 'Soffit and Fascia Materials Compared' },
+      {
+        type: 'p',
+        text: "The right material depends on your home's style and how much upkeep you want. Installation matters as much as the material.",
+      },
+      {
+        type: 'table',
+        head: ['Material', 'Strengths', 'Drawbacks'],
+        rows: [
+          ['Wood', 'Traditional look; easy to paint', 'Needs regular painting to resist rot; vulnerable to termites'],
+          ['Aluminum', 'Water-resistant; low maintenance', 'Can dent'],
+          ['Vinyl', "Wide color range; doesn't rot", 'May become brittle after years of strong UV'],
+          ['Fiber cement', 'Durable; generally more fire-resistant than wood or vinyl', 'Heavy; needs careful installation'],
+        ],
+      },
+      { type: 'h2', text: 'Signs Your Soffit or Fascia Need Attention' },
+      {
+        type: 'ul',
+        items: [
+          { html: '<strong>Peeling paint:</strong> the finish is breaking down and no longer protecting the material.' },
+          { html: '<strong>Soft spots or dark stains on wood:</strong> moisture has likely been getting in.' },
+          { html: '<strong>Gutters pulling away:</strong> the fascia behind them may not be holding fasteners well.' },
+          { html: '<strong>Birds or wasps around the roofline:</strong> they may have found an opening.' },
+          { html: '<strong>A hotter house or harder-working AC:</strong> a blocked soffit vent is one possible cause worth checking.' },
+        ],
+      },
+      {
+        type: 'p',
+        text: "Our climate speeds some of this up. UV breaks down paint and vinyl, temperature swings loosen fasteners and open seams, and high winds can lift loose panels. That's why we treat the roof edge as part of the whole roof system, not as separate trim.",
+      },
+      { type: 'h2', text: 'Maintenance Tips' },
+      {
+        type: 'ol',
+        items: [
+          { html: '<strong>Keep gutters clean.</strong> Clogged gutters back water up against the fascia, which is one of the most common causes of fascia rot.' },
+          { html: '<strong>Walk the perimeter after high winds or heavy rain.</strong> Look for loose panels and new stains.' },
+          { html: "<strong>Keep soffit vents clear.</strong> Make sure attic insulation isn't packed against them." },
+          { html: '<strong>Keep wood fascia painted.</strong> Paint is its main protection against sun and water.' },
+        ],
+      },
+      { type: 'h2', text: 'Protecting the Edge of Your Roof' },
+      {
+        type: 'p',
+        html: "Small problems like a peeling board or a loose panel are usually simpler to fix when they're caught early, before moisture or pests do more damage. Artistic Roofing provides <a href='/services'>soffit and fascia repair and replacement</a> as part of our roofing work. If you've noticed peeling paint, a sagging gutter, or an attic that runs hot, <a href='/contact'>contact Artistic Roofing</a> to schedule an inspection. We'll show you what we find and walk you through your options.",
+      },
+    ],
+  },
+  {
+    id: 'metal-roofing-sierra-vista',
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Is a metal roof noisy when it rains?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Not like a barn roof. On a home, metal goes over a solid deck, underlayment, and attic insulation, and most homeowners find rain noise comparable to other roof types.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does a metal roof attract lightning?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "No. Lightning tends to strike the tallest object nearby, whatever it's made of. And because metal is non-combustible, it won't fuel a fire the way combustible materials can.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Will a metal roof rust?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Residential panels are protected by galvanized or Galvalume coatings plus a paint finish. Rust risk is lower inland than on the coast, though scratches and cut edges should still be addressed.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can I put solar panels on a metal roof?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Yes. On standing seam roofs, mounting clamps attach to the seams without drilling through the panels. Check the roof manufacturer's warranty terms with your solar installer first.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Will the color fade in the Arizona sun?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "PVDF finishes such as Kynar 500 are designed to resist UV fading. Many manufacturers warranty against fading for a set period, so check the terms for your product.",
+          },
+        },
+      ],
+    },
+    title: 'Metal Roofing in Sierra Vista, AZ: Cost, Options, and What to Know Before You Invest',
+    category: 'Materials',
+    date: '2026-12-28',
+    author: 'Artistic Roofing Systems',
+    excerpt: 'Metal roofing costs more upfront than asphalt but can last up to 50 years. Here\'s what drives cost, how metal handles Sierra Vista\'s climate, and how it compares with tile and shingles.',
+    image: '/img/blog/metal-roofing-sierra-vista.png',
+    body: [
+      {
+        type: 'p',
+        text: "Sierra Vista roofs work hard all year. At about 4,600 feet, homes here get intense sun and UV exposure, wide swings between daytime heat and cool nights, high winds, and seasonal rain and hail. Artistic Roofing Systems LLC put this guide together to help homeowners decide whether a metal roof fits their home and budget, and what a good installation involves.",
+      },
+      { type: 'h2', text: 'Key Takeaways' },
+      {
+        type: 'ul',
+        items: [
+          'Metal costs more upfront than asphalt shingles, but with proper maintenance it can last considerably longer.',
+          'Reflective \u201ccool roof\u201d finishes help reduce how much heat the roof absorbs.',
+          'Metal is much lighter than clay or concrete tile.',
+          'The installation details (flashing, underlayment, ventilation) matter as much as the panels.',
+        ],
+      },
+      { type: 'h2', text: 'What Affects Metal Roofing Cost in Sierra Vista, AZ' },
+      {
+        type: 'p',
+        text: "Metal costs more upfront than standard asphalt shingles. What you're paying for is a longer service life and less routine upkeep. Your price will depend on:",
+      },
+      {
+        type: 'ol',
+        items: [
+          { html: '<strong>Material and gauge.</strong> Steel or aluminum, panel thickness, and finish (such as PVDF coatings like Kynar 500).' },
+          { html: '<strong>Panel profile.</strong> Standing seam generally costs more than exposed-fastener panels because of its concealed fastening system and added labor.' },
+          { html: '<strong>Roof geometry.</strong> Gables, valleys, dormers, and steep pitches mean more cutting and flashing work.' },
+          { html: "<strong>Tear-off and decking.</strong> We generally recommend removing the old roof so we can inspect the deck and repair damaged sections first. Covering a problem doesn't fix it." },
+        ],
+      },
+      {
+        type: 'p',
+        text: "For an existing home, the most reliable number comes from an on-site estimate.",
+      },
+      { type: 'h2', text: "How Metal Handles Sierra Vista's Climate" },
+      {
+        type: 'ul',
+        items: [
+          { html: "<strong>Sun and heat.</strong> Metal doesn't dry out or shed granules the way asphalt does. Reflective finishes can reduce attic heat and ease the load on your AC. Actual savings depend on your insulation and ventilation." },
+          { html: '<strong>Temperature swings.</strong> Metal expands in the heat and contracts at night. Standing seam systems use clips designed to allow that movement.' },
+          { html: "<strong>Wind.</strong> Interlocking panels leave far fewer exposed edges than individual shingles. Wind performance depends on the product's rating and how it's fastened." },
+          { html: "<strong>Fire.</strong> Metal is non-combustible, and many metal systems carry a Class A fire rating as a tested assembly. That matters where wildfire is a seasonal concern." },
+          { html: '<strong>Hail.</strong> Many metal products carry a Class 4 impact rating. Large hail can still leave cosmetic dents, because the rating measures resistance to penetration, not appearance.' },
+        ],
+      },
+      { type: 'h2', text: 'Metal vs. Asphalt vs. Tile' },
+      {
+        type: 'table',
+        head: ['', 'Metal', 'Asphalt Shingles', 'Clay/Concrete Tile'],
+        rows: [
+          ['Upfront cost', 'Higher', 'Lower', 'Higher'],
+          ['Service life', 'Can last up to 50 years with proper maintenance', 'Shorter; intense sun speeds up aging', 'Tile itself is long-lasting; underlayment beneath needs periodic replacement'],
+          ['Weight', 'Light', 'Light to moderate', 'Heavy'],
+          ['Maintenance', 'Low; periodic checks of flashing, sealants, fasteners', 'Moderate; granule loss, damaged shingles', 'Moderate; underlayment, cracked or displaced tiles'],
+          ['Fire rating', 'Class A available', 'Class A available on many products', 'Class A available'],
+          ['End of life', 'Recyclable', 'Usually landfilled', 'Limited recycling options'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "Because metal is much lighter than tile, it's a good fit for homeowners who want a long service life without adding significant load to the roof framing.",
+      },
+      { type: 'h2', text: 'Types of Metal Roofing' },
+      {
+        type: 'ol',
+        items: [
+          { html: '<strong>Standing seam.</strong> Fasteners are hidden under raised seams, so fewer penetrations are exposed. The clean lines suit contemporary and ranch-style homes.' },
+          { html: '<strong>Exposed-fastener (corrugated or ribbed).</strong> Panels are screwed through the face into the deck. It costs less, but the rubber washers age in the sun and need periodic inspection and eventual replacement.' },
+          { html: '<strong>Stone-coated steel.</strong> Steel panels with a stone-granule coating, made to look like tile, shake, or shingles.' },
+        ],
+      },
+      { type: 'h2', text: 'What a Quality Installation Involves' },
+      {
+        type: 'ol',
+        items: [
+          { html: '<strong>Deck and ventilation check.</strong> We look for rot, soft spots, and ventilation problems first. Balanced attic ventilation helps control heat and moisture under any roof.' },
+          { html: '<strong>High-temperature underlayment.</strong> Metal panels get hot, so we recommend a high-temperature synthetic underlayment rated for those conditions. It acts as a secondary water barrier.' },
+          { html: '<strong>Compatible flashing and fasteners.</strong> Dissimilar metals can cause galvanic corrosion, so flashings and fasteners should match the panel material.' },
+          { html: "Panel installation. Long panels cover large areas, so installation often moves faster than shingles once prep is done. Timelines depend on roof size, complexity, and weather, and we'll keep you updated along the way." },
+        ],
+      },
+      {
+        type: 'p',
+        html: "You can see the full range of what we do on our <a href='/services'>roofing services</a> page.",
+      },
+      { type: 'h2', text: 'Maintaining a Metal Roof' },
+      {
+        type: 'p',
+        text: "Low maintenance doesn't mean no maintenance:",
+      },
+      {
+        type: 'ul',
+        items: [
+          'Keep gutters and valleys clear of leaves, pine needles, and windblown debris.',
+          'Look the roof over once or twice a year and after major storms. Use binoculars from the ground, because walking on panels can damage them.',
+          'On exposed-fastener roofs, check screws and washers for wear.',
+          "Follow the manufacturer's care requirements, since they can affect warranty coverage.",
+        ],
+      },
+      { type: 'h2', text: 'Is Metal Right for Your Home?' },
+      {
+        type: 'p',
+        html: "A metal roof is a big investment, and the right choice depends on your home's structure, your budget, and how long you plan to stay. Learn more <a href='/about'>about Artistic Roofing</a>, or <a href='/contact'>contact us</a> to schedule an inspection and estimate. We'll walk you through the options that make sense for your roof and explain why.",
+      },
+    ],
+  },
 ];
 
 export default blogPosts;
