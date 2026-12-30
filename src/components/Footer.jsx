@@ -11,9 +11,9 @@ const navLinks = [
 ];
 
 const socials = [
-  { icon: '/img/footer/Icon.svg',   href: '#', label: 'Facebook' },
+  { icon: '/img/footer/Icon.svg',   href: 'https://www.facebook.com/artisticroofingsystems/', label: 'Facebook' },
   { icon: '/img/footer/Icon-1.svg', href: '#', label: 'X' },
-  { icon: '/img/footer/Icon-2.svg', href: '#', label: 'LinkedIn' },
+  { icon: '/img/footer/Icon-2.svg', href: 'https://www.linkedin.com/company/artistic-roofing-system-llc/', label: 'LinkedIn' },
   { icon: '/img/footer/Icon-3.svg', href: '#', label: 'Instagram' },
 ];
 
